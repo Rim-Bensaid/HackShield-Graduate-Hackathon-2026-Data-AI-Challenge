@@ -1,0 +1,369 @@
+{
+  "evidence_store": {
+    "claim_id": "CLM-EVAL-E13",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-10-20.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-10-20"
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The incident type is 'collision'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "collision",
+          "inferred": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The claimant describes the incident as: \"Lateral impact while parking.\".",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Lateral impact while parking.",
+          "declared_severity": "unspecified",
+          "declared_zones": [
+            "side"
+          ],
+          "vague_terms": []
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 1850 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "declared_amount",
+          "amount_eur": 1850.0
+        }
+      },
+      {
+        "evidence_id": "ev-policy-pol-syn-auto-001",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-SYN-AUTO-001",
+        "claim": "Policy POL-SYN-AUTO-001 covers collision_damage, theft, glass, valid from 2026-01-01 to 2026-12-31, deductible 300 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy",
+          "policy_id": "POL-SYN-AUTO-001",
+          "coverage": [
+            "collision_damage",
+            "theft",
+            "glass"
+          ],
+          "effective_from": "2026-01-01",
+          "effective_to": "2026-12-31",
+          "deductible_eur": 300.0
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "e13.txt#Montant total TTC",
+        "claim": "The repair estimate states a total of 1850 EUR incl. tax.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "estimate_amount",
+          "amount_eur": 1850.0,
+          "document": "e13.txt",
+          "reference": "E13",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "e13.txt#Date du devis",
+        "claim": "The repair estimate is dated 2026-10-21.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "estimate_date",
+          "estimate_date": "2026-10-21",
+          "document": "e13.txt",
+          "reference": "E13",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "e13.txt#Zone",
+        "claim": "The repair estimate covers: portiere avant gauche.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "estimate_zone",
+          "zone": "portiere avant gauche",
+          "zone_slug": "portiere-avant-gauche",
+          "document": "e13.txt",
+          "reference": "E13",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-form-missing-damage-photo",
+        "source_type": "form",
+        "source_ref": "claim.json#/attachments",
+        "claim": "No usable damage photo is available in the claim file.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "missing_document",
+          "document": "damage_photo"
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-01",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-01",
+        "claim": "Clause C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "confidence": 0.65,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-01",
+          "title": "Collision damage",
+          "retrieval_query": "collision damage",
+          "retrieval_topic": "incident_type",
+          "bm25_score": 2.127
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-03",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-03",
+        "claim": "Clause C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-03",
+          "title": "Evidence requirement",
+          "retrieval_query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "retrieval_topic": "evidence",
+          "bm25_score": 13.583
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-04",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-04",
+        "claim": "Clause C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-04",
+          "title": "Fraud review",
+          "retrieval_query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "retrieval_topic": "fraud",
+          "bm25_score": 9.843
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-05",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-05",
+        "claim": "Clause C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-05",
+          "title": "Deductible",
+          "retrieval_query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "retrieval_topic": "deductible",
+          "bm25_score": 12.64
+        }
+      },
+      {
+        "evidence_id": "ev-contract-coverage-assessment",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-01",
+        "claim": "Coverage assessment: covered_in_principle - 'collision_damage' coverage active on 2026-10-20.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "coverage_assessment",
+          "status": "covered_in_principle",
+          "reason": "'collision_damage' coverage active on 2026-10-20",
+          "clause_ids": [
+            "C-01"
+          ],
+          "supporting_evidence": [
+            "ev-clause-c-01",
+            "ev-policy-pol-syn-auto-001",
+            "ev-form-incident-type",
+            "ev-form-incident-date"
+          ],
+          "topic_clauses": {
+            "evidence": "ev-clause-c-03",
+            "fraud": "ev-clause-c-04",
+            "deductible": "ev-clause-c-05"
+          }
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.05,
+      "signals": [
+        "No fraud signal triggered (base score only)."
+      ],
+      "signal_details": []
+    },
+    "consistency": {
+      "status": "ambiguous",
+      "issues": [
+        "missing_document: No usable damage photo is available in the claim file. [ev-form-missing-damage-photo]"
+      ]
+    },
+    "errors": [
+      {
+        "agent": "image_agent",
+        "state": "low_quality",
+        "detail": "unreadable image: unclosed token: line 1, column 40",
+        "source_ref": "images/corrupt.svg"
+      }
+    ]
+  },
+  "decision": {
+    "claim_id": "CLM-EVAL-E13",
+    "status": "needs_human_review",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_score": 0.05,
+    "fraud_risk": "unknown",
+    "fraud_signals": [],
+    "confidence": 0.5,
+    "eligible_amount_eur": null,
+    "cited_evidence": [
+      "ev-clause-c-03",
+      "ev-form-missing-damage-photo"
+    ],
+    "cited_clauses": [
+      "C-03"
+    ],
+    "explanation": [
+      {
+        "text": "Required evidence is missing; clause C-03 requires human review (missing evidence is not proof of fraud).",
+        "evidence_ids": [
+          "ev-clause-c-03",
+          "ev-form-missing-damage-photo"
+        ]
+      }
+    ],
+    "errors": [
+      {
+        "agent": "image_agent",
+        "state": "low_quality",
+        "detail": "unreadable image: unclosed token: line 1, column 40",
+        "source_ref": "images/corrupt.svg"
+      }
+    ],
+    "letter": "Subject: your claim CLM-EVAL-E13\n\nDear policyholder,\n\nYour file is incomplete or needs a manual check (clause(s) C-03). A claims handler will contact you about the missing items.\n\nKind regards,\nClaims department\n\n[Synthetic prototype output - not a real insurance decision.]",
+    "rejected_decision": null
+  },
+  "trace": {
+    "claim": {
+      "claim_id": "CLM-EVAL-E13",
+      "policy_id": "POL-SYN-AUTO-001",
+      "policy": {
+        "policy_id": "POL-SYN-AUTO-001",
+        "product": "auto-premium",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "coverage": [
+          "collision_damage",
+          "theft",
+          "glass"
+        ],
+        "deductible_eur": 300
+      },
+      "policy_source": "policies.json",
+      "declared_at": null,
+      "reported_by": "policyholder",
+      "incident": {
+        "date": "2026-10-20",
+        "type": "collision",
+        "type_inferred": false,
+        "description": "Lateral impact while parking.",
+        "location": null
+      },
+      "estimated_amount_eur": 1850,
+      "notes": []
+    },
+    "attachments": [
+      "images/corrupt.svg",
+      "docs/e13.txt"
+    ],
+    "notes": [],
+    "classified": {
+      "image": [
+        "images/corrupt.svg"
+      ],
+      "document": [
+        "docs/e13.txt"
+      ],
+      "audio": []
+    },
+    "retrieval": [
+      {
+        "topic": "incident_type",
+        "query": "collision damage",
+        "clause_id": "C-01",
+        "score": 2.127
+      },
+      {
+        "topic": "evidence",
+        "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+        "clause_id": "C-03",
+        "score": 13.583
+      },
+      {
+        "topic": "fraud",
+        "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+        "clause_id": "C-04",
+        "score": 9.843
+      },
+      {
+        "topic": "deductible",
+        "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+        "clause_id": "C-05",
+        "score": 12.64
+      }
+    ]
+  },
+  "timings_ms": {
+    "validator": 0.0,
+    "classifier": 0.02,
+    "form_agent": 0.07,
+    "document_agent": 0.12,
+    "image_agent": 0.61,
+    "contract_reasoner": 0.16,
+    "fraud_aggregator": 0.03,
+    "auditor": 0.02,
+    "arbiter": 0.03,
+    "citation_validator": 0.01
+  },
+  "agent_failures": {
+    "image_agent": 1
+  },
+  "latency_ms": 1.97,
+  "latency_runs_ms": [
+    1.81,
+    1.61,
+    1.59,
+    1.54,
+    1.97
+  ]
+}

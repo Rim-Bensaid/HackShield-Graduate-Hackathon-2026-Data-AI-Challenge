@@ -1,0 +1,229 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>VeriClaim demo - Star Stream</title><style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f5f6f8;color:#1d2330}
+header{background:#1d2330;color:#fff;padding:18px 28px}header h1{margin:0;font-size:22px}
+header p{margin:4px 0 0;color:#b9c0cc;font-size:13px}
+nav{padding:10px 28px;background:#fff;border-bottom:1px solid #e2e5ea;position:sticky;top:0}
+nav a{margin-right:14px;color:#2754c5;text-decoration:none;font-size:14px}
+section{background:#fff;margin:18px 28px;padding:18px 22px;border-radius:10px;border:1px solid #e2e5ea}
+h2{margin:0 0 10px;font-size:19px}h3{font-size:15px;margin:18px 0 6px;color:#3a4252}
+.badges span{display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;margin:0 6px 6px 0;font-weight:600}
+.ok{background:#dff3e4;color:#17602f}.warn{background:#fff1d6;color:#7a5200}.bad{background:#fde1e1;color:#8a1f1f}.neu{background:#e7ebf3;color:#2b3550}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #eceef2;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f8f9fb}code{background:#f1f3f6;padding:1px 4px;border-radius:4px;font-size:12px}
+.imgs img{height:120px;border:1px solid #ddd;border-radius:6px;margin-right:8px}
+pre{background:#f8f9fb;padding:10px;border-radius:6px;white-space:pre-wrap;font-size:12.5px}
+.bar{height:10px;background:#eceef2;border-radius:5px;width:220px;display:inline-block;vertical-align:middle}
+.bar i{display:block;height:10px;border-radius:5px}
+</style></head><body><header><h1>VeriClaim - Star Stream</h1><p>Synthetic data only. Prototype output, not a real insurance decision.</p></header><nav><a href="#CLM-SYN-001">CLM-SYN-001</a><a href="#CLM-SYN-002">CLM-SYN-002</a><a href="#CLM-SYN-003">CLM-SYN-003</a><a href="#CLM-SYN-004">CLM-SYN-004</a></nav>
+<section id="CLM-SYN-001"><h2>CLM-SYN-001</h2>
+<div class="badges"><span class="ok">decided</span><span class="neu">coverage: covered</span>
+<span class="ok">route: automatic</span><span class="neu">fraud risk: low</span>
+<span class="neu">confidence: 0.88</span><span class="neu">eligible: 1550 EUR</span>
+<span class="neu">latency: 1.63 ms</span></div>
+<p>Fraud score <b>0.05</b> <span class="bar"><i style="width:5%;background:#2e9e5b"></i></span>
+&nbsp; Clauses cited: <b>C-01, C-05</b></p>
+<h3>1. Incoming file</h3><pre>{
+ &quot;claim_id&quot;: &quot;CLM-SYN-001&quot;,
+ &quot;policy_id&quot;: &quot;POL-SYN-AUTO-001&quot;,
+ &quot;policy&quot;: {
+  &quot;policy_id&quot;: &quot;POL-SYN-AUTO-001&quot;,
+  &quot;product&quot;: &quot;auto-premium&quot;,
+  &quot;effective_from&quot;: &quot;2026-01-01&quot;,
+  &quot;effective_to&quot;: &quot;2026-12-31&quot;,
+  &quot;coverage&quot;: [
+   &quot;collision_damage&quot;,
+   &quot;theft&quot;,
+   &quot;glass&quot;
+  ],
+  &quot;deductible_eur&quot;: 300
+ },
+ &quot;policy_source&quot;: &quot;policies.json&quot;,
+ &quot;declared_at&quot;: null,
+ &quot;reported_by&quot;: &quot;policyholder&quot;,
+ &quot;incident&quot;: {
+  &quot;date&quot;: &quot;2026-11-17&quot;,
+  &quot;type&quot;: &quot;collision&quot;,
+  &quot;type_inferred&quot;: false,
+  &quot;description&quot;: &quot;Lateral impact while parking.&quot;,
+  &quot;location&quot;: null
+ },
+ &quot;estimated_amount_eur&quot;: 1850,
+ &quot;notes&quot;: []
+}</pre>
+<div class="imgs"><img title="../sample-claim/damage-left-side.svg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcwMCIgdmlld0JveD0iMCAwIDEyMDAgNzAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+SWxsdXN0cmF0aW9uIHN5bnRoZXRpcXVlIGQndW4gZG9tbWFnZSBsYXRlcmFsPC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYyI+VmVoaWN1bGUgdnUgZGUgY290ZSBhdmVjIHVuZSB6b25lIHJvdWdlIHN1ciBsYSBwb3J0aWVyZSBhdmFudCBnYXVjaGUuPC9kZXNjPgogIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcwMCIgZmlsbD0iI2VlZjJmNSIvPgogIDxyZWN0IHk9IjUyMCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTgwIiBmaWxsPSIjY2JkNWRjIi8+CiAgPHBhdGggZD0iTTE3MCA0NjAgTDI2MCAzMDAgUTI5MCAyNTAgMzcwIDI0NSBMNzkwIDI0NSBRODc1IDI1MCA5MzUgMzI1IEwxMDMwIDQ2MCBaIiBmaWxsPSIjZjdmOGY5IiBzdHJva2U9IiMyNDM3NDYiIHN0cm9rZS13aWR0aD0iMTIiLz4KICA8cGF0aCBkPSJNMzY1IDI2MCBMNDQ1IDI2MCBMNDQ1IDM5NSBMMjkwIDM5NSBMMzAwIDMyNSBRMzE1IDI3MCAzNjUgMjYwWiIgZmlsbD0iI2E5YzVkNiIgc3Ryb2tlPSIjMjQzNzQ2IiBzdHJva2Utd2lkdGg9IjgiLz4KICA8cGF0aCBkPSJNNDY1IDI2MCBMNjIwIDI2MCBMNjIwIDM5NSBMNDY1IDM5NSBaIiBmaWxsPSIjYTljNWQ2IiBzdHJva2U9IiMyNDM3NDYiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxwYXRoIGQ9Ik02NDAgMjYwIEw3ODUgMjYwIFE4NDUgMjY1IDg4NSAzMjUgTDkxNSAzOTUgTDY0MCAzOTUgWiIgZmlsbD0iI2E5YzVkNiIgc3Ryb2tlPSIjMjQzNzQ2IiBzdHJva2Utd2lkdGg9IjgiLz4KICA8Y2lyY2xlIGN4PSIzNDAiIGN5PSI0NzAiIHI9IjcyIiBmaWxsPSIjMjQzNzQ2Ii8+PGNpcmNsZSBjeD0iMzQwIiBjeT0iNDcwIiByPSIzNCIgZmlsbD0iI2Q5ZTFlNiIvPgogIDxjaXJjbGUgY3g9Ijg2NSIgY3k9IjQ3MCIgcj0iNzIiIGZpbGw9IiMyNDM3NDYiLz48Y2lyY2xlIGN4PSI4NjUiIGN5PSI0NzAiIHI9IjM0IiBmaWxsPSIjZDllMWU2Ii8+CiAgPHBhdGggZD0iTTQ2NSAyODAgTDYyMCAyODAgTDYyMCAzOTUgTDQ2NSAzOTUgWiIgZmlsbD0iI2RjNGI0YiIgZmlsbC1vcGFjaXR5PSIuNzIiIHN0cm9rZT0iI2E4MjIyMiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWRhc2hhcnJheT0iMTggMTIiLz4KICA8cGF0aCBkPSJNNTAwIDMyMCBsMjggMzQgMzYgLTU1IDMwIDQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMTIiLz4KICA8dGV4dCB4PSI1NSIgeT0iODAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjQzNzQ2Ij5ET05ORUUgU1lOVEhFVElRVUUgLSBET01NQUdFIExBVEVSQUw8L3RleHQ+CiAgPHRleHQgeD0iNTUiIHk9IjEyNSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiM0MjU1NjMiPlpvbmUgYSBhbmFseXNlciA6IHBvcnRpZXJlIGF2YW50IGdhdWNoZTwvdGV4dD4KPC9zdmc+"></div>
+<h3>2. EvidenceStore (what the blind arbiter sees)</h3>
+<table><tr><th>evidence_id</th><th>source</th><th>ref</th><th>claim</th><th>conf.</th></tr><tr><td><code>ev-form-incident-date</code></td><td>form</td><td>claim.json#/incident/date</td><td>The declared incident date is 2026-11-17.</td><td>1.0</td></tr><tr><td><code>ev-form-incident-type</code></td><td>form</td><td>claim.json#/incident/type</td><td>The incident type is &#x27;collision&#x27;.</td><td>1.0</td></tr><tr><td><code>ev-form-description</code></td><td>form</td><td>claim.json#/incident/description</td><td>The claimant describes the incident as: &quot;Lateral impact while parking.&quot;.</td><td>1.0</td></tr><tr><td><code>ev-form-declared-amount</code></td><td>form</td><td>claim.json#/estimated_amount_eur</td><td>The claimant declares an estimated amount of 1850 EUR.</td><td>1.0</td></tr><tr><td><code>ev-policy-pol-syn-auto-001</code></td><td>contract</td><td>policies.json#POL-SYN-AUTO-001</td><td>Policy POL-SYN-AUTO-001 covers collision_damage, theft, glass, valid from 2026-01-01 to 2026-12-31, deductible 300 EUR.</td><td>1.0</td></tr><tr><td><code>ev-image-damage-left-side</code></td><td>image</td><td>damage-left-side.svg#portiere-avant-gauche</td><td>The image shows moderate damage on portiere avant gauche (side view).</td><td>0.9</td></tr><tr><td><code>ev-pdf-estimate-amount</code></td><td>pdf</td><td>repair-estimate.txt#Montant total TTC</td><td>The repair estimate states a total of 1850 EUR incl. tax.</td><td>0.99</td></tr><tr><td><code>ev-pdf-estimate-date</code></td><td>pdf</td><td>repair-estimate.txt#Date du devis</td><td>The repair estimate is dated 2026-11-18.</td><td>0.99</td></tr><tr><td><code>ev-pdf-estimate-zone</code></td><td>pdf</td><td>repair-estimate.txt#Zone</td><td>The repair estimate covers: aile avant gauche et portiere avant gauche.</td><td>0.95</td></tr><tr><td><code>ev-clause-c-01</code></td><td>contract</td><td>auto-policy-synthetic.md#C-01</td><td>Clause C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.</td><td>0.65</td></tr><tr><td><code>ev-clause-c-03</code></td><td>contract</td><td>auto-policy-synthetic.md#C-03</td><td>Clause C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-04</code></td><td>contract</td><td>auto-policy-synthetic.md#C-04</td><td>Clause C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-05</code></td><td>contract</td><td>auto-policy-synthetic.md#C-05</td><td>Clause C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.</td><td>0.99</td></tr><tr><td><code>ev-contract-coverage-assessment</code></td><td>contract</td><td>auto-policy-synthetic.md#C-01</td><td>Coverage assessment: covered_in_principle - &#x27;collision_damage&#x27; coverage active on 2026-11-17.</td><td>0.95</td></tr></table>
+<h3>3. Contract retrieval (BM25)</h3><table><tr><th>topic</th><th>query</th><th>top clause</th><th>score</th></tr><tr><td>incident_type</td><td>collision damage</td><td>C-01</td><td>2.127</td></tr><tr><td>evidence</td><td>claimant must provide evidence of the damage; missing evidence requires human review</td><td>C-03</td><td>13.583</td></tr><tr><td>fraud</td><td>contradictions between declared date, damage description and repair estimate require fraud review</td><td>C-04</td><td>9.843</td></tr><tr><td>deductible</td><td>deductible subtracted from the eligible repair amount when a covered claim is accepted</td><td>C-05</td><td>12.64</td></tr></table>
+<h3>4. Fraud signals</h3><ul><li>No fraud signal triggered (base score only).</li></ul>
+<h3>5. Coherence audit: consistent</h3><ul><li>none</li></ul>
+<h3>6. Decision and justification</h3><ul><li>Covered under clause C-01: &#x27;collision_damage&#x27; coverage active on 2026-11-17; the damage seen in the evidence is consistent with the declared event.<br><code>ev-clause-c-01</code> <code>ev-contract-coverage-assessment</code> <code>ev-policy-pol-syn-auto-001</code> <code>ev-form-incident-type</code> <code>ev-form-incident-date</code> <code>ev-image-damage-left-side</code></li><li>Clause C-05: deductible of 300 EUR subtracted from the eligible amount 1850 EUR -&gt; 1550 EUR.<br><code>ev-clause-c-05</code> <code>ev-policy-pol-syn-auto-001</code> <code>ev-form-declared-amount</code> <code>ev-pdf-estimate-amount</code></li></ul>
+<h3>7. Errors / degraded states</h3><ul><li>none</li></ul>
+<h3>8. Draft letter</h3><pre>Subject: your claim CLM-SYN-001
+
+Dear policyholder,
+
+Your claim is accepted under clause(s) C-01, C-05. After the deductible, the eligible amount is 1550 EUR.
+
+Kind regards,
+Claims department
+
+[Synthetic prototype output - not a real insurance decision.]</pre>
+</section>
+<section id="CLM-SYN-002"><h2>CLM-SYN-002</h2>
+<div class="badges"><span class="warn">needs_human_review</span><span class="neu">coverage: undetermined</span>
+<span class="warn">route: human_review</span><span class="neu">fraud risk: unknown</span>
+<span class="neu">confidence: 0.5</span><span class="neu">eligible: -</span>
+<span class="neu">latency: 1.32 ms</span></div>
+<p>Fraud score <b>0.2</b> <span class="bar"><i style="width:20%;background:#2e9e5b"></i></span>
+&nbsp; Clauses cited: <b>C-03</b></p>
+<h3>1. Incoming file</h3><pre>{
+ &quot;claim_id&quot;: &quot;CLM-SYN-002&quot;,
+ &quot;policy_id&quot;: &quot;POL-SYN-AUTO-002&quot;,
+ &quot;policy&quot;: {
+  &quot;policy_id&quot;: &quot;POL-SYN-AUTO-002&quot;,
+  &quot;product&quot;: &quot;auto-premium&quot;,
+  &quot;effective_from&quot;: &quot;2026-01-01&quot;,
+  &quot;effective_to&quot;: &quot;2026-12-31&quot;,
+  &quot;coverage&quot;: [
+   &quot;collision_damage&quot;,
+   &quot;theft&quot;,
+   &quot;glass&quot;
+  ],
+  &quot;deductible_eur&quot;: 500
+ },
+ &quot;policy_source&quot;: &quot;policies.json&quot;,
+ &quot;declared_at&quot;: null,
+ &quot;reported_by&quot;: &quot;policyholder&quot;,
+ &quot;incident&quot;: {
+  &quot;date&quot;: &quot;2026-11-20&quot;,
+  &quot;type&quot;: &quot;collision&quot;,
+  &quot;type_inferred&quot;: false,
+  &quot;description&quot;: &quot;Front impact at low speed.&quot;,
+  &quot;location&quot;: null
+ },
+ &quot;estimated_amount_eur&quot;: 4200,
+ &quot;notes&quot;: []
+}</pre>
+<div class="imgs"><img title="../sample-claim/damage-front-bumper.svg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcwMCIgdmlld0JveD0iMCAwIDEyMDAgNzAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+VnVlIGF2YW50IHN5bnRoZXRpcXVlIHNhbnMgZG9tbWFnZSBub3RhYmxlPC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYyI+VmVoaWN1bGUgdnUgZGUgZmFjZSBhdmVjIHVuIHBhcmUtY2hvY3MgaW50YWN0LjwvZGVzYz4KICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3MDAiIGZpbGw9IiNlZGY0ZjEiLz4KICA8cmVjdCB5PSI1NDAiIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iI2M4ZDhkMSIvPgogIDxwYXRoIGQ9Ik0yNTAgNDcwIEwzMDUgMjYwIFEzMzAgMjA1IDM5MCAxODAgTDgxMCAxODAgUTg3MCAyMDUgODk1IDI2MCBMOTUwIDQ3MCBaIiBmaWxsPSIjZjlmYmZhIiBzdHJva2U9IiMyOTQ0M2QiIHN0cm9rZS13aWR0aD0iMTIiLz4KICA8cGF0aCBkPSJNMzc1IDIyNSBRNjAwIDE1MCA4MjUgMjI1IEw3ODAgMzUwIEw0MjAgMzUwIFoiIGZpbGw9IiNhOWNjZDEiIHN0cm9rZT0iIzI5NDQzZCIgc3Ryb2tlLXdpZHRoPSI5Ii8+CiAgPHBhdGggZD0iTTI3MCA0MzAgUTYwMCA0OTAgOTMwIDQzMCBMOTUwIDUwNSBRNjAwIDU3MCAyNTAgNTA1IFoiIGZpbGw9IiM4ZWIyYTciIHN0cm9rZT0iIzI5NDQzZCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgogIDxjaXJjbGUgY3g9IjM5MCIgY3k9IjM5NSIgcj0iMjgiIGZpbGw9IiMyNDM3NDYiLz48Y2lyY2xlIGN4PSI4MTAiIGN5PSIzOTUiIHI9IjI4IiBmaWxsPSIjMjQzNzQ2Ii8+CiAgPHRleHQgeD0iNTUiIHk9IjgwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzI5NDQzZCI+RE9OTkVFIFNZTlRIRVRJUVVFIC0gVlVFIEFWQU5UPC90ZXh0PgogIDx0ZXh0IHg9IjU1IiB5PSIxMjUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmaWxsPSIjNDI2MzViIj5QYXJlLWNob2NzIGF2YW50IDogYXVjdW4gZG9tbWFnZSBub3RhYmxlPC90ZXh0Pgo8L3N2Zz4="></div>
+<h3>2. EvidenceStore (what the blind arbiter sees)</h3>
+<table><tr><th>evidence_id</th><th>source</th><th>ref</th><th>claim</th><th>conf.</th></tr><tr><td><code>ev-form-incident-date</code></td><td>form</td><td>claim.json#/incident/date</td><td>The declared incident date is 2026-11-20.</td><td>1.0</td></tr><tr><td><code>ev-form-incident-type</code></td><td>form</td><td>claim.json#/incident/type</td><td>The incident type is &#x27;collision&#x27;.</td><td>1.0</td></tr><tr><td><code>ev-form-description</code></td><td>form</td><td>claim.json#/incident/description</td><td>The claimant describes the incident as: &quot;Front impact at low speed.&quot;.</td><td>1.0</td></tr><tr><td><code>ev-form-declared-amount</code></td><td>form</td><td>claim.json#/estimated_amount_eur</td><td>The claimant declares an estimated amount of 4200 EUR.</td><td>1.0</td></tr><tr><td><code>ev-policy-pol-syn-auto-002</code></td><td>contract</td><td>policies.json#POL-SYN-AUTO-002</td><td>Policy POL-SYN-AUTO-002 covers collision_damage, theft, glass, valid from 2026-01-01 to 2026-12-31, deductible 500 EUR.</td><td>1.0</td></tr><tr><td><code>ev-image-damage-front-bumper</code></td><td>image</td><td>damage-front-bumper.svg#pare-chocs-avant</td><td>The image (front view, Pare-chocs avant) shows no notable damage.</td><td>0.88</td></tr><tr><td><code>ev-form-missing-repair-estimate</code></td><td>form</td><td>claim.json#/attachments</td><td>No usable repair estimate is available in the claim file.</td><td>1.0</td></tr><tr><td><code>ev-clause-c-01</code></td><td>contract</td><td>auto-policy-synthetic.md#C-01</td><td>Clause C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.</td><td>0.65</td></tr><tr><td><code>ev-clause-c-03</code></td><td>contract</td><td>auto-policy-synthetic.md#C-03</td><td>Clause C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-04</code></td><td>contract</td><td>auto-policy-synthetic.md#C-04</td><td>Clause C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-05</code></td><td>contract</td><td>auto-policy-synthetic.md#C-05</td><td>Clause C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.</td><td>0.99</td></tr><tr><td><code>ev-contract-coverage-assessment</code></td><td>contract</td><td>auto-policy-synthetic.md#C-01</td><td>Coverage assessment: covered_in_principle - &#x27;collision_damage&#x27; coverage active on 2026-11-20.</td><td>0.95</td></tr></table>
+<h3>3. Contract retrieval (BM25)</h3><table><tr><th>topic</th><th>query</th><th>top clause</th><th>score</th></tr><tr><td>incident_type</td><td>collision damage</td><td>C-01</td><td>2.127</td></tr><tr><td>evidence</td><td>claimant must provide evidence of the damage; missing evidence requires human review</td><td>C-03</td><td>13.583</td></tr><tr><td>fraud</td><td>contradictions between declared date, damage description and repair estimate require fraud review</td><td>C-04</td><td>9.843</td></tr><tr><td>deductible</td><td>deductible subtracted from the eligible repair amount when a covered claim is accepted</td><td>C-05</td><td>12.64</td></tr></table>
+<h3>4. Fraud signals</h3><ul><li>A collision is declared but no submitted image shows notable damage. [ev-form-incident-type, ev-image-damage-front-bumper] (w=0.2)</li></ul>
+<h3>5. Coherence audit: ambiguous</h3><ul><li>declared_damage_not_visible: A collision is declared but no submitted image shows notable damage. [ev-form-incident-type, ev-image-damage-front-bumper]</li><li>missing_document: No usable repair estimate is available in the claim file. [ev-form-missing-repair-estimate]</li></ul>
+<h3>6. Decision and justification</h3><ul><li>Required evidence is missing; clause C-03 requires human review (missing evidence is not proof of fraud).<br><code>ev-clause-c-03</code> <code>ev-form-missing-repair-estimate</code></li></ul>
+<h3>7. Errors / degraded states</h3><ul><li>none</li></ul>
+<h3>8. Draft letter</h3><pre>Subject: your claim CLM-SYN-002
+
+Dear policyholder,
+
+Your file is incomplete or needs a manual check (clause(s) C-03). A claims handler will contact you about the missing items.
+
+Kind regards,
+Claims department
+
+[Synthetic prototype output - not a real insurance decision.]</pre>
+</section>
+<section id="CLM-SYN-003"><h2>CLM-SYN-003</h2>
+<div class="badges"><span class="bad">needs_human_review</span><span class="neu">coverage: undetermined</span>
+<span class="bad">route: fraud_review</span><span class="neu">fraud risk: high</span>
+<span class="neu">confidence: 0.64</span><span class="neu">eligible: -</span>
+<span class="neu">latency: 1.74 ms</span></div>
+<p>Fraud score <b>0.727</b> <span class="bar"><i style="width:73%;background:#c73a3a"></i></span>
+&nbsp; Clauses cited: <b>C-01, C-04</b></p>
+<h3>1. Incoming file</h3><pre>{
+ &quot;claim_id&quot;: &quot;CLM-SYN-003&quot;,
+ &quot;policy_id&quot;: &quot;POL-SYN-AUTO-003&quot;,
+ &quot;policy&quot;: {
+  &quot;policy_id&quot;: &quot;POL-SYN-AUTO-003&quot;,
+  &quot;product&quot;: &quot;auto-standard&quot;,
+  &quot;effective_from&quot;: &quot;2026-06-01&quot;,
+  &quot;effective_to&quot;: &quot;2026-12-31&quot;,
+  &quot;coverage&quot;: [
+   &quot;collision_damage&quot;
+  ],
+  &quot;deductible_eur&quot;: 750
+ },
+ &quot;policy_source&quot;: &quot;policies.json&quot;,
+ &quot;declared_at&quot;: null,
+ &quot;reported_by&quot;: &quot;policyholder&quot;,
+ &quot;incident&quot;: {
+  &quot;date&quot;: &quot;2026-11-25&quot;,
+  &quot;type&quot;: &quot;collision&quot;,
+  &quot;type_inferred&quot;: false,
+  &quot;description&quot;: &quot;Major damage reported after an alleged overnight incident.&quot;,
+  &quot;location&quot;: null
+ },
+ &quot;estimated_amount_eur&quot;: 9800,
+ &quot;notes&quot;: []
+}</pre>
+<div class="imgs"><img title="../sample-claim/damage-left-side.svg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcwMCIgdmlld0JveD0iMCAwIDEyMDAgNzAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+SWxsdXN0cmF0aW9uIHN5bnRoZXRpcXVlIGQndW4gZG9tbWFnZSBsYXRlcmFsPC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYyI+VmVoaWN1bGUgdnUgZGUgY290ZSBhdmVjIHVuZSB6b25lIHJvdWdlIHN1ciBsYSBwb3J0aWVyZSBhdmFudCBnYXVjaGUuPC9kZXNjPgogIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcwMCIgZmlsbD0iI2VlZjJmNSIvPgogIDxyZWN0IHk9IjUyMCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTgwIiBmaWxsPSIjY2JkNWRjIi8+CiAgPHBhdGggZD0iTTE3MCA0NjAgTDI2MCAzMDAgUTI5MCAyNTAgMzcwIDI0NSBMNzkwIDI0NSBRODc1IDI1MCA5MzUgMzI1IEwxMDMwIDQ2MCBaIiBmaWxsPSIjZjdmOGY5IiBzdHJva2U9IiMyNDM3NDYiIHN0cm9rZS13aWR0aD0iMTIiLz4KICA8cGF0aCBkPSJNMzY1IDI2MCBMNDQ1IDI2MCBMNDQ1IDM5NSBMMjkwIDM5NSBMMzAwIDMyNSBRMzE1IDI3MCAzNjUgMjYwWiIgZmlsbD0iI2E5YzVkNiIgc3Ryb2tlPSIjMjQzNzQ2IiBzdHJva2Utd2lkdGg9IjgiLz4KICA8cGF0aCBkPSJNNDY1IDI2MCBMNjIwIDI2MCBMNjIwIDM5NSBMNDY1IDM5NSBaIiBmaWxsPSIjYTljNWQ2IiBzdHJva2U9IiMyNDM3NDYiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxwYXRoIGQ9Ik02NDAgMjYwIEw3ODUgMjYwIFE4NDUgMjY1IDg4NSAzMjUgTDkxNSAzOTUgTDY0MCAzOTUgWiIgZmlsbD0iI2E5YzVkNiIgc3Ryb2tlPSIjMjQzNzQ2IiBzdHJva2Utd2lkdGg9IjgiLz4KICA8Y2lyY2xlIGN4PSIzNDAiIGN5PSI0NzAiIHI9IjcyIiBmaWxsPSIjMjQzNzQ2Ii8+PGNpcmNsZSBjeD0iMzQwIiBjeT0iNDcwIiByPSIzNCIgZmlsbD0iI2Q5ZTFlNiIvPgogIDxjaXJjbGUgY3g9Ijg2NSIgY3k9IjQ3MCIgcj0iNzIiIGZpbGw9IiMyNDM3NDYiLz48Y2lyY2xlIGN4PSI4NjUiIGN5PSI0NzAiIHI9IjM0IiBmaWxsPSIjZDllMWU2Ii8+CiAgPHBhdGggZD0iTTQ2NSAyODAgTDYyMCAyODAgTDYyMCAzOTUgTDQ2NSAzOTUgWiIgZmlsbD0iI2RjNGI0YiIgZmlsbC1vcGFjaXR5PSIuNzIiIHN0cm9rZT0iI2E4MjIyMiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWRhc2hhcnJheT0iMTggMTIiLz4KICA8cGF0aCBkPSJNNTAwIDMyMCBsMjggMzQgMzYgLTU1IDMwIDQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMTIiLz4KICA8dGV4dCB4PSI1NSIgeT0iODAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjQzNzQ2Ij5ET05ORUUgU1lOVEhFVElRVUUgLSBET01NQUdFIExBVEVSQUw8L3RleHQ+CiAgPHRleHQgeD0iNTUiIHk9IjEyNSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiM0MjU1NjMiPlpvbmUgYSBhbmFseXNlciA6IHBvcnRpZXJlIGF2YW50IGdhdWNoZTwvdGV4dD4KPC9zdmc+"></div>
+<h3>2. EvidenceStore (what the blind arbiter sees)</h3>
+<table><tr><th>evidence_id</th><th>source</th><th>ref</th><th>claim</th><th>conf.</th></tr><tr><td><code>ev-form-incident-date</code></td><td>form</td><td>claim.json#/incident/date</td><td>The declared incident date is 2026-11-25.</td><td>1.0</td></tr><tr><td><code>ev-form-incident-type</code></td><td>form</td><td>claim.json#/incident/type</td><td>The incident type is &#x27;collision&#x27;.</td><td>1.0</td></tr><tr><td><code>ev-form-description</code></td><td>form</td><td>claim.json#/incident/description</td><td>The claimant describes the incident as: &quot;Major damage reported after an alleged overnight incident.&quot;.</td><td>1.0</td></tr><tr><td><code>ev-form-declared-amount</code></td><td>form</td><td>claim.json#/estimated_amount_eur</td><td>The claimant declares an estimated amount of 9800 EUR.</td><td>1.0</td></tr><tr><td><code>ev-policy-pol-syn-auto-003</code></td><td>contract</td><td>policies.json#POL-SYN-AUTO-003</td><td>Policy POL-SYN-AUTO-003 covers collision_damage, valid from 2026-06-01 to 2026-12-31, deductible 750 EUR.</td><td>1.0</td></tr><tr><td><code>ev-image-damage-left-side</code></td><td>image</td><td>damage-left-side.svg#portiere-avant-gauche</td><td>The image shows moderate damage on portiere avant gauche (side view).</td><td>0.9</td></tr><tr><td><code>ev-pdf-estimate-amount</code></td><td>pdf</td><td>repair-estimate.txt#Montant total TTC</td><td>The repair estimate states a total of 1850 EUR incl. tax.</td><td>0.99</td></tr><tr><td><code>ev-pdf-estimate-date</code></td><td>pdf</td><td>repair-estimate.txt#Date du devis</td><td>The repair estimate is dated 2026-11-18.</td><td>0.99</td></tr><tr><td><code>ev-pdf-estimate-zone</code></td><td>pdf</td><td>repair-estimate.txt#Zone</td><td>The repair estimate covers: aile avant gauche et portiere avant gauche.</td><td>0.95</td></tr><tr><td><code>ev-clause-c-01</code></td><td>contract</td><td>auto-policy-synthetic.md#C-01</td><td>Clause C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.</td><td>0.65</td></tr><tr><td><code>ev-clause-c-03</code></td><td>contract</td><td>auto-policy-synthetic.md#C-03</td><td>Clause C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-04</code></td><td>contract</td><td>auto-policy-synthetic.md#C-04</td><td>Clause C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-05</code></td><td>contract</td><td>auto-policy-synthetic.md#C-05</td><td>Clause C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.</td><td>0.99</td></tr><tr><td><code>ev-contract-coverage-assessment</code></td><td>contract</td><td>auto-policy-synthetic.md#C-01</td><td>Coverage assessment: covered_in_principle - &#x27;collision_damage&#x27; coverage active on 2026-11-25.</td><td>0.95</td></tr></table>
+<h3>3. Contract retrieval (BM25)</h3><table><tr><th>topic</th><th>query</th><th>top clause</th><th>score</th></tr><tr><td>incident_type</td><td>collision damage</td><td>C-01</td><td>2.127</td></tr><tr><td>evidence</td><td>claimant must provide evidence of the damage; missing evidence requires human review</td><td>C-03</td><td>13.583</td></tr><tr><td>fraud</td><td>contradictions between declared date, damage description and repair estimate require fraud review</td><td>C-04</td><td>9.843</td></tr><tr><td>deductible</td><td>deductible subtracted from the eligible repair amount when a covered claim is accepted</td><td>C-05</td><td>12.64</td></tr></table>
+<h3>4. Fraud signals</h3><ul><li>Repair estimate dated 2026-11-18 is earlier than the declared incident date 2026-11-25. [ev-pdf-estimate-date, ev-form-incident-date] (w=0.45)</li><li>Declared amount 9800 EUR differs from the repair estimate 1850 EUR (x5.30). [ev-form-declared-amount, ev-pdf-estimate-amount] (w=0.35)</li><li>The description suggests severe damage but the image shows moderate damage. [ev-form-description, ev-image-damage-left-side] (w=0.15)</li><li>Circumstances are vague or unwitnessed (alleged, overnight). [ev-form-description] (w=0.1)</li></ul>
+<h3>5. Coherence audit: inconsistent</h3><ul><li>estimate_predates_incident: Repair estimate dated 2026-11-18 is earlier than the declared incident date 2026-11-25. [ev-pdf-estimate-date, ev-form-incident-date]</li><li>amount_mismatch: Declared amount 9800 EUR differs from the repair estimate 1850 EUR (x5.30). [ev-form-declared-amount, ev-pdf-estimate-amount]</li><li>severity_mismatch: The description suggests severe damage but the image shows moderate damage. [ev-form-description, ev-image-damage-left-side]</li><li>coverage looks applicable but the fraud score is high</li></ul>
+<h3>6. Decision and justification</h3><ul><li>Coverage depends on the damage being consistent with the declared event (C-01).<br><code>ev-clause-c-01</code> <code>ev-contract-coverage-assessment</code></li><li>Material contradictions found (fraud score 0.727, high risk); clause C-04 requires a fraud review. A fraud signal is not proof of fraud.<br><code>ev-clause-c-04</code> <code>ev-pdf-estimate-date</code> <code>ev-form-incident-date</code> <code>ev-form-declared-amount</code> <code>ev-pdf-estimate-amount</code> <code>ev-form-description</code> <code>ev-image-damage-left-side</code></li></ul>
+<h3>7. Errors / degraded states</h3><ul><li>none</li></ul>
+<h3>8. Draft letter</h3><pre>Subject: your claim CLM-SYN-003
+
+Dear policyholder,
+
+Your file requires additional verification by our team before a decision can be made. This is a standard check and does not prejudge the outcome.
+
+Kind regards,
+Claims department
+
+[Synthetic prototype output - not a real insurance decision.]</pre>
+</section>
+<section id="CLM-SYN-004"><h2>CLM-SYN-004</h2>
+<div class="badges"><span class="ok">decided</span><span class="neu">coverage: not_covered</span>
+<span class="ok">route: automatic</span><span class="neu">fraud risk: low</span>
+<span class="neu">confidence: 0.94</span><span class="neu">eligible: -</span>
+<span class="neu">latency: 1.4 ms</span></div>
+<p>Fraud score <b>0.1</b> <span class="bar"><i style="width:10%;background:#2e9e5b"></i></span>
+&nbsp; Clauses cited: <b>C-02</b></p>
+<h3>1. Incoming file</h3><pre>{
+ &quot;claim_id&quot;: &quot;CLM-SYN-004&quot;,
+ &quot;policy_id&quot;: &quot;POL-SYN-AUTO-004&quot;,
+ &quot;policy&quot;: {
+  &quot;policy_id&quot;: &quot;POL-SYN-AUTO-004&quot;,
+  &quot;product&quot;: &quot;auto-basic&quot;,
+  &quot;effective_from&quot;: &quot;2026-01-01&quot;,
+  &quot;effective_to&quot;: &quot;2026-12-31&quot;,
+  &quot;coverage&quot;: [
+   &quot;third_party_liability&quot;
+  ],
+  &quot;deductible_eur&quot;: 0
+ },
+ &quot;policy_source&quot;: &quot;policies.json&quot;,
+ &quot;declared_at&quot;: null,
+ &quot;reported_by&quot;: &quot;policyholder&quot;,
+ &quot;incident&quot;: {
+  &quot;date&quot;: &quot;2026-11-28&quot;,
+  &quot;type&quot;: &quot;mechanical_failure&quot;,
+  &quot;type_inferred&quot;: false,
+  &quot;description&quot;: &quot;Engine failure without a collision.&quot;,
+  &quot;location&quot;: null
+ },
+ &quot;estimated_amount_eur&quot;: 3100,
+ &quot;notes&quot;: []
+}</pre>
+<div class="imgs"></div>
+<h3>2. EvidenceStore (what the blind arbiter sees)</h3>
+<table><tr><th>evidence_id</th><th>source</th><th>ref</th><th>claim</th><th>conf.</th></tr><tr><td><code>ev-form-incident-date</code></td><td>form</td><td>claim.json#/incident/date</td><td>The declared incident date is 2026-11-28.</td><td>1.0</td></tr><tr><td><code>ev-form-incident-type</code></td><td>form</td><td>claim.json#/incident/type</td><td>The incident type is &#x27;mechanical_failure&#x27;.</td><td>1.0</td></tr><tr><td><code>ev-form-description</code></td><td>form</td><td>claim.json#/incident/description</td><td>The claimant describes the incident as: &quot;Engine failure without a collision.&quot;.</td><td>1.0</td></tr><tr><td><code>ev-form-declared-amount</code></td><td>form</td><td>claim.json#/estimated_amount_eur</td><td>The claimant declares an estimated amount of 3100 EUR.</td><td>1.0</td></tr><tr><td><code>ev-policy-pol-syn-auto-004</code></td><td>contract</td><td>policies.json#POL-SYN-AUTO-004</td><td>Policy POL-SYN-AUTO-004 covers third_party_liability, valid from 2026-01-01 to 2026-12-31, deductible 0 EUR.</td><td>1.0</td></tr><tr><td><code>ev-pdf-estimate-amount</code></td><td>pdf</td><td>repair-estimate.txt#Montant total TTC</td><td>The repair estimate states a total of 1850 EUR incl. tax.</td><td>0.99</td></tr><tr><td><code>ev-pdf-estimate-date</code></td><td>pdf</td><td>repair-estimate.txt#Date du devis</td><td>The repair estimate is dated 2026-11-18.</td><td>0.99</td></tr><tr><td><code>ev-pdf-estimate-zone</code></td><td>pdf</td><td>repair-estimate.txt#Zone</td><td>The repair estimate covers: aile avant gauche et portiere avant gauche.</td><td>0.95</td></tr><tr><td><code>ev-clause-c-02</code></td><td>contract</td><td>auto-policy-synthetic.md#C-02</td><td>Clause C-02 (Mechanical failure): Mechanical failure without an insured collision is excluded from `collision_damage` coverage.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-03</code></td><td>contract</td><td>auto-policy-synthetic.md#C-03</td><td>Clause C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-04</code></td><td>contract</td><td>auto-policy-synthetic.md#C-04</td><td>Clause C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.</td><td>0.99</td></tr><tr><td><code>ev-clause-c-05</code></td><td>contract</td><td>auto-policy-synthetic.md#C-05</td><td>Clause C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.</td><td>0.99</td></tr><tr><td><code>ev-contract-coverage-assessment</code></td><td>contract</td><td>auto-policy-synthetic.md#C-02</td><td>Coverage assessment: excluded - incident type &#x27;mechanical_failure&#x27; is excluded by clause C-02.</td><td>0.95</td></tr></table>
+<h3>3. Contract retrieval (BM25)</h3><table><tr><th>topic</th><th>query</th><th>top clause</th><th>score</th></tr><tr><td>incident_type</td><td>mechanical failure damage</td><td>C-02</td><td>5.542</td></tr><tr><td>evidence</td><td>claimant must provide evidence of the damage; missing evidence requires human review</td><td>C-03</td><td>13.583</td></tr><tr><td>fraud</td><td>contradictions between declared date, damage description and repair estimate require fraud review</td><td>C-04</td><td>9.843</td></tr><tr><td>deductible</td><td>deductible subtracted from the eligible repair amount when a covered claim is accepted</td><td>C-05</td><td>12.64</td></tr></table>
+<h3>4. Fraud signals</h3><ul><li>The estimate covers body parts (aile avant gauche et portiere avant gauche) while the declared event is &#x27;mechanical_failure&#x27;; the estimate is treated as not relevant to this event. [ev-pdf-estimate-zone, ev-form-incident-type] (w=0.1)</li></ul>
+<h3>5. Coherence audit: ambiguous</h3><ul><li>document_event_mismatch: The estimate covers body parts (aile avant gauche et portiere avant gauche) while the declared event is &#x27;mechanical_failure&#x27;; the estimate is treated as not relevant to this event. [ev-pdf-estimate-zone, ev-form-incident-type]</li></ul>
+<h3>6. Decision and justification</h3><ul><li>Coverage is not applicable: incident type &#x27;mechanical_failure&#x27; is excluded by clause C-02.<br><code>ev-contract-coverage-assessment</code> <code>ev-clause-c-02</code> <code>ev-policy-pol-syn-auto-004</code> <code>ev-form-incident-type</code></li></ul>
+<h3>7. Errors / degraded states</h3><ul><li>none</li></ul>
+<h3>8. Draft letter</h3><pre>Subject: your claim CLM-SYN-004
+
+Dear policyholder,
+
+After review of your contract, the declared event is not covered (clause(s) C-02). You may contest this decision by replying to this letter.
+
+Kind regards,
+Claims department
+
+[Synthetic prototype output - not a real insurance decision.]</pre>
+</section></body></html>

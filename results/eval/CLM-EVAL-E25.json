@@ -1,0 +1,375 @@
+{
+  "evidence_store": {
+    "claim_id": "CLM-EVAL-E25",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-10-08.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-10-08"
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The incident type is 'glass'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "glass",
+          "inferred": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The claimant describes the incident as: \"Windshield cracked by a stone on the motorway.\".",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Windshield cracked by a stone on the motorway.",
+          "declared_severity": "unspecified",
+          "declared_zones": [],
+          "vague_terms": []
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 600 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "declared_amount",
+          "amount_eur": 600.0
+        }
+      },
+      {
+        "evidence_id": "ev-policy-pol-eval-007",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-EVAL-007",
+        "claim": "Policy POL-EVAL-007 covers theft, glass, valid from 2026-01-01 to 2026-12-31, deductible 100 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy",
+          "policy_id": "POL-EVAL-007",
+          "coverage": [
+            "theft",
+            "glass"
+          ],
+          "effective_from": "2026-01-01",
+          "effective_to": "2026-12-31",
+          "deductible_eur": 100.0
+        }
+      },
+      {
+        "evidence_id": "ev-image-front-windshield-moderate",
+        "source_type": "image",
+        "source_ref": "front_windshield_moderate.svg#pare-brise",
+        "claim": "The image shows severe damage on pare-brise (front view).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "zone": "pare-brise",
+          "zone_slug": "pare-brise",
+          "view": "front",
+          "severity": "severe",
+          "damage_ratio": 0.1951,
+          "damage_regions": 1,
+          "backend": "svg-geometry",
+          "conflict": false
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "e25.txt#Montant total TTC",
+        "claim": "The repair estimate states a total of 600 EUR incl. tax.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "estimate_amount",
+          "amount_eur": 600.0,
+          "document": "e25.txt",
+          "reference": "E25",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "e25.txt#Date du devis",
+        "claim": "The repair estimate is dated 2026-10-09.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "estimate_date",
+          "estimate_date": "2026-10-09",
+          "document": "e25.txt",
+          "reference": "E25",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "e25.txt#Zone",
+        "claim": "The repair estimate covers: pare-brise.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "estimate_zone",
+          "zone": "pare-brise",
+          "zone_slug": "pare-brise",
+          "document": "e25.txt",
+          "reference": "E25",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-01",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-01",
+        "claim": "Clause C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "confidence": 0.62,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-01",
+          "title": "Collision damage",
+          "retrieval_query": "glass damage",
+          "retrieval_topic": "incident_type",
+          "bm25_score": 0.549
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-03",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-03",
+        "claim": "Clause C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-03",
+          "title": "Evidence requirement",
+          "retrieval_query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "retrieval_topic": "evidence",
+          "bm25_score": 13.583
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-04",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-04",
+        "claim": "Clause C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-04",
+          "title": "Fraud review",
+          "retrieval_query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "retrieval_topic": "fraud",
+          "bm25_score": 9.843
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-05",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-05",
+        "claim": "Clause C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-05",
+          "title": "Deductible",
+          "retrieval_query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "retrieval_topic": "deductible",
+          "bm25_score": 12.64
+        }
+      },
+      {
+        "evidence_id": "ev-contract-coverage-assessment",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-01",
+        "claim": "Coverage assessment: covered_in_principle - 'glass' coverage active on 2026-10-08.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "coverage_assessment",
+          "status": "covered_in_principle",
+          "reason": "'glass' coverage active on 2026-10-08",
+          "clause_ids": [
+            "C-01"
+          ],
+          "supporting_evidence": [
+            "ev-clause-c-01",
+            "ev-policy-pol-eval-007",
+            "ev-form-incident-type",
+            "ev-form-incident-date"
+          ],
+          "topic_clauses": {
+            "evidence": "ev-clause-c-03",
+            "fraud": "ev-clause-c-04",
+            "deductible": "ev-clause-c-05"
+          }
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.05,
+      "signals": [
+        "No fraud signal triggered (base score only)."
+      ],
+      "signal_details": []
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": []
+    },
+    "errors": []
+  },
+  "decision": {
+    "claim_id": "CLM-EVAL-E25",
+    "status": "decided",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_score": 0.05,
+    "fraud_risk": "low",
+    "fraud_signals": [],
+    "confidence": 0.88,
+    "eligible_amount_eur": 500.0,
+    "cited_evidence": [
+      "ev-clause-c-01",
+      "ev-contract-coverage-assessment",
+      "ev-policy-pol-eval-007",
+      "ev-form-incident-type",
+      "ev-form-incident-date",
+      "ev-image-front-windshield-moderate",
+      "ev-clause-c-05",
+      "ev-form-declared-amount",
+      "ev-pdf-estimate-amount"
+    ],
+    "cited_clauses": [
+      "C-01",
+      "C-05"
+    ],
+    "explanation": [
+      {
+        "text": "Covered under clause C-01: 'glass' coverage active on 2026-10-08; the damage seen in the evidence is consistent with the declared event.",
+        "evidence_ids": [
+          "ev-clause-c-01",
+          "ev-contract-coverage-assessment",
+          "ev-policy-pol-eval-007",
+          "ev-form-incident-type",
+          "ev-form-incident-date",
+          "ev-image-front-windshield-moderate"
+        ]
+      },
+      {
+        "text": "Clause C-05: deductible of 100 EUR subtracted from the eligible amount 600 EUR -> 500 EUR.",
+        "evidence_ids": [
+          "ev-clause-c-05",
+          "ev-policy-pol-eval-007",
+          "ev-form-declared-amount",
+          "ev-pdf-estimate-amount"
+        ]
+      }
+    ],
+    "errors": [],
+    "letter": "Subject: your claim CLM-EVAL-E25\n\nDear policyholder,\n\nYour claim is accepted under clause(s) C-01, C-05. After the deductible, the eligible amount is 500 EUR.\n\nKind regards,\nClaims department\n\n[Synthetic prototype output - not a real insurance decision.]",
+    "rejected_decision": null
+  },
+  "trace": {
+    "claim": {
+      "claim_id": "CLM-EVAL-E25",
+      "policy_id": "POL-EVAL-007",
+      "policy": {
+        "policy_id": "POL-EVAL-007",
+        "product": "auto-glass",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "coverage": [
+          "theft",
+          "glass"
+        ],
+        "deductible_eur": 100
+      },
+      "policy_source": "policies.json",
+      "declared_at": null,
+      "reported_by": "policyholder",
+      "incident": {
+        "date": "2026-10-08",
+        "type": "glass",
+        "type_inferred": false,
+        "description": "Windshield cracked by a stone on the motorway.",
+        "location": null
+      },
+      "estimated_amount_eur": 600,
+      "notes": []
+    },
+    "attachments": [
+      "images/front_windshield_moderate.svg",
+      "docs/e25.txt"
+    ],
+    "notes": [],
+    "classified": {
+      "image": [
+        "images/front_windshield_moderate.svg"
+      ],
+      "document": [
+        "docs/e25.txt"
+      ],
+      "audio": []
+    },
+    "retrieval": [
+      {
+        "topic": "incident_type",
+        "query": "glass damage",
+        "clause_id": "C-01",
+        "score": 0.549
+      },
+      {
+        "topic": "evidence",
+        "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+        "clause_id": "C-03",
+        "score": 13.583
+      },
+      {
+        "topic": "fraud",
+        "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+        "clause_id": "C-04",
+        "score": 9.843
+      },
+      {
+        "topic": "deductible",
+        "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+        "clause_id": "C-05",
+        "score": 12.64
+      }
+    ]
+  },
+  "timings_ms": {
+    "validator": 0.0,
+    "classifier": 0.02,
+    "form_agent": 0.07,
+    "document_agent": 0.25,
+    "image_agent": 0.34,
+    "contract_reasoner": 0.13,
+    "fraud_aggregator": 0.03,
+    "auditor": 0.01,
+    "arbiter": 0.04,
+    "citation_validator": 0.01
+  },
+  "agent_failures": {},
+  "latency_ms": 1.71,
+  "latency_runs_ms": [
+    1.6,
+    1.39,
+    1.52,
+    1.54,
+    1.71
+  ]
+}

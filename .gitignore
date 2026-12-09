@@ -11,3 +11,13 @@ participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+# --- team Star Stream ---
+# VehiDE images and annotations stay local (licence + size)
+data/vehide/*
+!data/vehide/README.md
+# Kaggle token and model weights
+kaggle.json
+models/*.pt
+*.pt
+.venv/
+venv/

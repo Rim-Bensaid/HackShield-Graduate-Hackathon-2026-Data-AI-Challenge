@@ -1,0 +1,2767 @@
+{
+  "metrics": {
+    "dev": {
+      "n_cases": 4,
+      "route_accuracy": 1.0,
+      "coverage_accuracy": 1.0,
+      "decision_accuracy_route_and_coverage": 1.0,
+      "human_review_rate": 0.5,
+      "expected_human_review_rate": 0.5,
+      "routing": {
+        "automatic": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "human_review": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "fraud_review": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 2,
+          "human_review": 0,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 0,
+          "human_review": 1,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 0,
+          "fraud_review": 1
+        }
+      },
+      "fraud": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3
+        },
+        "threshold_high": 0.5,
+        "threshold_medium": 0.3
+      },
+      "citations": {
+        "decisions_with_invalid_citation": 0,
+        "required_clause_recall": 1.0
+      },
+      "eligible_amount_exact_match": 0.0,
+      "latency_ms": {
+        "mean": 1.79,
+        "p95": 2.73,
+        "max": 2.73
+      },
+      "retrieval_rank1_accuracy": 1.0,
+      "agent_failures": {},
+      "cost_per_claim_eur": 0.0
+    },
+    "eval": {
+      "n_cases": 34,
+      "route_accuracy": 0.853,
+      "coverage_accuracy": 0.882,
+      "decision_accuracy_route_and_coverage": 0.853,
+      "human_review_rate": 0.588,
+      "expected_human_review_rate": 0.588,
+      "routing": {
+        "automatic": {
+          "precision": 0.857,
+          "recall": 0.857,
+          "f1": 0.857,
+          "support": 14
+        },
+        "human_review": {
+          "precision": 0.812,
+          "recall": 0.867,
+          "f1": 0.839,
+          "support": 15
+        },
+        "fraud_review": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.889,
+          "support": 5
+        }
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 12,
+          "human_review": 2,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 2,
+          "human_review": 13,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 1,
+          "fraud_review": 4
+        }
+      },
+      "fraud": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.889,
+        "confusion": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tn": 29
+        },
+        "threshold_high": 0.5,
+        "threshold_medium": 0.3
+      },
+      "citations": {
+        "decisions_with_invalid_citation": 0,
+        "required_clause_recall": 0.912
+      },
+      "eligible_amount_exact_match": 0.778,
+      "latency_ms": {
+        "mean": 2.26,
+        "p95": 2.21,
+        "max": 21.78
+      },
+      "retrieval_rank1_accuracy": 0.992,
+      "agent_failures": {
+        "document_agent": 2,
+        "image_agent": 1
+      },
+      "cost_per_claim_eur": 0.0
+    },
+    "all": {
+      "n_cases": 38,
+      "route_accuracy": 0.868,
+      "coverage_accuracy": 0.895,
+      "decision_accuracy_route_and_coverage": 0.868,
+      "human_review_rate": 0.579,
+      "expected_human_review_rate": 0.579,
+      "routing": {
+        "automatic": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875,
+          "support": 16
+        },
+        "human_review": {
+          "precision": 0.824,
+          "recall": 0.875,
+          "f1": 0.848,
+          "support": 16
+        },
+        "fraud_review": {
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "support": 6
+        }
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 14,
+          "human_review": 2,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 2,
+          "human_review": 14,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 1,
+          "fraud_review": 5
+        }
+      },
+      "fraud": {
+        "precision": 1.0,
+        "recall": 0.833,
+        "f1": 0.909,
+        "confusion": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 1,
+          "tn": 32
+        },
+        "threshold_high": 0.5,
+        "threshold_medium": 0.3
+      },
+      "citations": {
+        "decisions_with_invalid_citation": 0,
+        "required_clause_recall": 0.921
+      },
+      "eligible_amount_exact_match": 0.7,
+      "latency_ms": {
+        "mean": 2.21,
+        "p95": 2.52,
+        "max": 21.78
+      },
+      "retrieval_rank1_accuracy": 0.993,
+      "agent_failures": {
+        "document_agent": 2,
+        "image_agent": 1
+      },
+      "cost_per_claim_eur": 0.0
+    }
+  },
+  "rows": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "scenario": "",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": 1550.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 2.734,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.08,
+        "image_agent": 0.24,
+        "document_agent": 0.41,
+        "contract_reasoner": 0.14,
+        "fraud_aggregator": 0.04,
+        "auditor": 0.02,
+        "arbiter": 0.05,
+        "citation_validator": 0.01
+      },
+      "split": "dev"
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "scenario": "",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.2,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.336,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.01,
+        "form_agent": 0.07,
+        "image_agent": 0.18,
+        "contract_reasoner": 0.12,
+        "fraud_aggregator": 0.03,
+        "auditor": 0.02,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "dev"
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "scenario": "",
+      "exp_route": "fraud_review",
+      "pred_route": "fraud_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "high",
+      "pred_risk": "high",
+      "fraud_score": 0.727,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 1.77,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.07,
+        "form_agent": 0.07,
+        "image_agent": 0.26,
+        "document_agent": 0.45,
+        "contract_reasoner": 0.15,
+        "fraud_aggregator": 0.08,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "dev"
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "scenario": "",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "not_covered",
+      "pred_coverage": "not_covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.1,
+      "status": "decided",
+      "required_clauses": [
+        "C-02"
+      ],
+      "cited_clauses": [
+        "C-02"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 1.33,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "mechanical failure damage",
+          "clause_id": "C-02",
+          "score": 5.542
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "mechanical_failure",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.01,
+        "form_agent": 0.1,
+        "document_agent": 0.09,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.03,
+        "auditor": 0.02,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "dev"
+    },
+    {
+      "claim_id": "CLM-EVAL-E01",
+      "scenario": "clean covered side damage",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": 1800,
+      "pred_amount": 1800.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 1.766,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "document_agent": 0.31,
+        "image_agent": 0.38,
+        "contract_reasoner": 0.15,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.05,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E02",
+      "scenario": "clean covered front, small amount gap",
+      "exp_route": "automatic",
+      "pred_route": "human_review",
+      "exp_coverage": "covered",
+      "pred_coverage": "undetermined",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.15,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": false,
+      "exp_amount": 2000,
+      "pred_amount": null,
+      "route_ok": false,
+      "coverage_ok": false,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 1.798,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.08,
+        "image_agent": 0.25,
+        "document_agent": 0.43,
+        "contract_reasoner": 0.14,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E03",
+      "scenario": "clean covered rear, zero deductible",
+      "exp_route": "automatic",
+      "pred_route": "human_review",
+      "exp_coverage": "covered",
+      "pred_coverage": "undetermined",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.15,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": false,
+      "exp_amount": 1900,
+      "pred_amount": null,
+      "route_ok": false,
+      "coverage_ok": false,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 1.694,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "document_agent": 0.29,
+        "image_agent": 0.34,
+        "contract_reasoner": 0.17,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E04",
+      "scenario": "minor damage declared as minor",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": 150,
+      "pred_amount": 150.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 1.682,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.1,
+        "document_agent": 0.22,
+        "image_agent": 0.32,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.04,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E05",
+      "scenario": "severe damage declared as major (consistent)",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": 7300,
+      "pred_amount": 7300.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 2.164,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.13,
+        "image_agent": 0.29,
+        "document_agent": 0.58,
+        "contract_reasoner": 0.22,
+        "fraud_aggregator": 0.08,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E06",
+      "scenario": "two images (one damaged, one clear)",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": 1550,
+      "pred_amount": 1550.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 2.5220000000000002,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "image_agent": 1.33,
+        "document_agent": 0.55,
+        "contract_reasoner": 0.23,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E07",
+      "scenario": "real PDF estimate",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": 1550,
+      "pred_amount": 1550.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 21.776,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.11,
+        "image_agent": 0.36,
+        "document_agent": 1.58,
+        "contract_reasoner": 0.27,
+        "fraud_aggregator": 0.06,
+        "auditor": 0.02,
+        "arbiter": 0.05,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E08",
+      "scenario": "complete file + unsupported audio attachment",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": 900,
+      "pred_amount": 900.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 2.2079999999999997,
+      "errors": [
+        "classifier:invalid_input"
+      ],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.12,
+        "image_agent": 0.39,
+        "document_agent": 0.49,
+        "contract_reasoner": 0.19,
+        "fraud_aggregator": 0.06,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E09",
+      "scenario": "no repair estimate",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.05,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.632,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.01,
+        "form_agent": 0.13,
+        "image_agent": 0.24,
+        "contract_reasoner": 0.25,
+        "fraud_aggregator": 0.03,
+        "auditor": 0.01,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E10",
+      "scenario": "no damage photo",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.05,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.608,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.01,
+        "form_agent": 0.12,
+        "document_agent": 0.14,
+        "contract_reasoner": 0.2,
+        "fraud_aggregator": 0.06,
+        "auditor": 0.02,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E11",
+      "scenario": "attachment file missing on disk",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.05,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.728,
+      "errors": [
+        "classifier:invalid_input"
+      ],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.05,
+        "form_agent": 0.07,
+        "image_agent": 0.19,
+        "contract_reasoner": 0.21,
+        "fraud_aggregator": 0.06,
+        "auditor": 0.01,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E12",
+      "scenario": "empty (unreadable) estimate",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.05,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.888,
+      "errors": [
+        "document_agent:low_quality"
+      ],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {
+        "document_agent": 1
+      },
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "document_agent": 0.25,
+        "image_agent": 0.29,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.03,
+        "auditor": 0.01,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E13",
+      "scenario": "corrupted image file",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.05,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.812,
+      "errors": [
+        "image_agent:low_quality"
+      ],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {
+        "image_agent": 1
+      },
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.08,
+        "image_agent": 0.15,
+        "document_agent": 0.3,
+        "contract_reasoner": 0.15,
+        "fraud_aggregator": 0.04,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E14",
+      "scenario": "estimate without total amount",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.05,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.818,
+      "errors": [
+        "document_agent:extraction_failed"
+      ],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {
+        "document_agent": 1
+      },
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.08,
+        "image_agent": 0.27,
+        "document_agent": 0.4,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.03,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E15",
+      "scenario": "estimate dated before the incident",
+      "exp_route": "fraud_review",
+      "pred_route": "fraud_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "high",
+      "pred_risk": "medium",
+      "fraud_score": 0.45,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 5,
+      "latency_ms": 1.938,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.08,
+        "image_agent": 0.27,
+        "document_agent": 0.42,
+        "contract_reasoner": 0.16,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E16",
+      "scenario": "inflated amount x6 + major vs moderate",
+      "exp_route": "fraud_review",
+      "pred_route": "fraud_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "high",
+      "pred_risk": "medium",
+      "fraud_score": 0.448,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 7,
+      "latency_ms": 1.9280000000000002,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "image_agent": 0.28,
+        "document_agent": 0.41,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.03,
+        "arbiter": 0.05,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E17",
+      "scenario": "new policy + amount x3 + unknown circumstances",
+      "exp_route": "fraud_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "high",
+      "pred_risk": "medium",
+      "fraud_score": 0.411,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "cited_clauses": [
+        "C-04"
+      ],
+      "clauses_ok": false,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": false,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 7,
+      "latency_ms": 1.8840000000000001,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.12,
+        "image_agent": 0.26,
+        "document_agent": 0.43,
+        "contract_reasoner": 0.14,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E18",
+      "scenario": "estimate predates incident + no visible damage",
+      "exp_route": "fraud_review",
+      "pred_route": "fraud_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "high",
+      "pred_risk": "high",
+      "fraud_score": 0.56,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 7,
+      "latency_ms": 1.95,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.12,
+        "document_agent": 0.28,
+        "image_agent": 0.34,
+        "contract_reasoner": 0.18,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E19",
+      "scenario": "inflated amount x4",
+      "exp_route": "fraud_review",
+      "pred_route": "fraud_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "high",
+      "pred_risk": "medium",
+      "fraud_score": 0.33,
+      "status": "needs_human_review",
+      "required_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 5,
+      "latency_ms": 1.908,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.08,
+        "image_agent": 0.23,
+        "document_agent": 0.44,
+        "contract_reasoner": 0.14,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E20",
+      "scenario": "mechanical failure (exclusion)",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "not_covered",
+      "pred_coverage": "not_covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-02"
+      ],
+      "cited_clauses": [
+        "C-02"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 1.266,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "mechanical failure damage",
+          "clause_id": "C-02",
+          "score": 5.542
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "mechanical_failure",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.01,
+        "form_agent": 0.07,
+        "document_agent": 0.09,
+        "contract_reasoner": 0.12,
+        "fraud_aggregator": 0.03,
+        "auditor": 0.01,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E21",
+      "scenario": "mechanical failure without documents",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "not_covered",
+      "pred_coverage": "not_covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-02"
+      ],
+      "cited_clauses": [
+        "C-02"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 0.986,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "mechanical failure damage",
+          "clause_id": "C-02",
+          "score": 5.542
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "mechanical_failure",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.0,
+        "form_agent": 0.06,
+        "contract_reasoner": 0.11,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.02,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E22",
+      "scenario": "collision on third-party-only policy",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "not_covered",
+      "pred_coverage": "not_covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01"
+      ],
+      "cited_clauses": [
+        "C-01"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 1.752,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "image_agent": 0.2,
+        "document_agent": 0.39,
+        "contract_reasoner": 0.12,
+        "fraud_aggregator": 0.04,
+        "auditor": 0.01,
+        "arbiter": 0.03,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E23",
+      "scenario": "expired policy",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "not_covered",
+      "pred_coverage": "not_covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.15,
+      "status": "decided",
+      "required_clauses": [
+        "C-01"
+      ],
+      "cited_clauses": [
+        "C-01"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 5,
+      "latency_ms": 1.754,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.08,
+        "image_agent": 0.21,
+        "document_agent": 0.4,
+        "contract_reasoner": 0.17,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E24",
+      "scenario": "incident before policy start",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "not_covered",
+      "pred_coverage": "not_covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [
+        "C-01"
+      ],
+      "cited_clauses": [
+        "C-01"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 5,
+      "latency_ms": 1.734,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "image_agent": 0.21,
+        "document_agent": 0.39,
+        "contract_reasoner": 0.16,
+        "fraud_aggregator": 0.04,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E25",
+      "scenario": "glass claim: policy covers glass but the contract has no glass clause",
+      "exp_route": "human_review",
+      "pred_route": "automatic",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "decided",
+      "required_clauses": [],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": 500.0,
+      "route_ok": false,
+      "coverage_ok": false,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 1.782,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "glass damage",
+          "clause_id": "C-01",
+          "score": 0.549
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "glass",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "document_agent": 0.27,
+        "image_agent": 0.31,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.07,
+        "auditor": 0.01,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E26",
+      "scenario": "image text says no damage but a damage region is drawn",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.05,
+      "status": "needs_human_review",
+      "required_clauses": [],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 2,
+      "latency_ms": 1.8559999999999999,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "document_agent": 0.4,
+        "image_agent": 0.45,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.04,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E27",
+      "scenario": "description 'major' vs moderate photo only",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.15,
+      "status": "needs_human_review",
+      "required_clauses": [],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 1.864,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "document_agent": 0.15,
+        "image_agent": 0.45,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E28",
+      "scenario": "late declaration (45 days) otherwise clean",
+      "exp_route": "automatic",
+      "pred_route": "automatic",
+      "exp_coverage": "covered",
+      "pred_coverage": "covered",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.1,
+      "status": "decided",
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": 1600,
+      "pred_amount": 1600.0,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 1.852,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "image_agent": 0.23,
+        "document_agent": 0.42,
+        "contract_reasoner": 0.2,
+        "fraud_aggregator": 0.06,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E29",
+      "scenario": "amount gap x1.5 only",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.08,
+      "status": "needs_human_review",
+      "required_clauses": [],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 1.786,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.07,
+        "image_agent": 0.25,
+        "document_agent": 0.41,
+        "contract_reasoner": 0.15,
+        "fraud_aggregator": 0.05,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E30",
+      "scenario": "estimate zone differs from damaged zone",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "low",
+      "pred_risk": "low",
+      "fraud_score": 0.1,
+      "status": "needs_human_review",
+      "required_clauses": [],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 4,
+      "latency_ms": 2.194,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.04,
+        "form_agent": 0.12,
+        "image_agent": 0.29,
+        "document_agent": 0.52,
+        "contract_reasoner": 0.15,
+        "fraud_aggregator": 0.08,
+        "auditor": 0.02,
+        "arbiter": 0.03,
+        "citation_validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E31",
+      "scenario": "new policy (10 days) + unwitnessed night incident, no contradiction",
+      "exp_route": "human_review",
+      "pred_route": "automatic",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "covered",
+      "exp_risk": "medium",
+      "pred_risk": "low",
+      "fraud_score": 0.235,
+      "status": "decided",
+      "required_clauses": [],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": 1600.0,
+      "route_ok": false,
+      "coverage_ok": false,
+      "citation_invalid": false,
+      "n_cited": 9,
+      "latency_ms": 2.0220000000000002,
+      "errors": [],
+      "retrieval": [
+        {
+          "topic": "incident_type",
+          "query": "collision damage",
+          "clause_id": "C-01",
+          "score": 2.127
+        },
+        {
+          "topic": "evidence",
+          "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "clause_id": "C-03",
+          "score": 13.583
+        },
+        {
+          "topic": "fraud",
+          "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "clause_id": "C-04",
+          "score": 9.843
+        },
+        {
+          "topic": "deductible",
+          "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "clause_id": "C-05",
+          "score": 12.64
+        }
+      ],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0,
+        "classifier": 0.02,
+        "form_agent": 0.12,
+        "document_agent": 0.27,
+        "image_agent": 0.34,
+        "contract_reasoner": 0.13,
+        "fraud_aggregator": 0.07,
+        "auditor": 0.02,
+        "arbiter": 0.04,
+        "citation_validator": 0.01
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E32",
+      "scenario": "invalid incident date",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.0,
+      "status": "invalid_input",
+      "required_clauses": [],
+      "cited_clauses": [],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 0,
+      "latency_ms": 0.068,
+      "errors": [
+        "validator:invalid_input"
+      ],
+      "retrieval": [],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E33",
+      "scenario": "unknown policy",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.0,
+      "status": "invalid_input",
+      "required_clauses": [],
+      "cited_clauses": [],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 0,
+      "latency_ms": 0.052000000000000005,
+      "errors": [
+        "validator:invalid_input"
+      ],
+      "retrieval": [],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0
+      },
+      "split": "eval"
+    },
+    {
+      "claim_id": "CLM-EVAL-E34",
+      "scenario": "negative amount",
+      "exp_route": "human_review",
+      "pred_route": "human_review",
+      "exp_coverage": "undetermined",
+      "pred_coverage": "undetermined",
+      "exp_risk": "unknown",
+      "pred_risk": "unknown",
+      "fraud_score": 0.0,
+      "status": "invalid_input",
+      "required_clauses": [],
+      "cited_clauses": [],
+      "clauses_ok": true,
+      "exp_amount": null,
+      "pred_amount": null,
+      "route_ok": true,
+      "coverage_ok": true,
+      "citation_invalid": false,
+      "n_cited": 0,
+      "latency_ms": 0.052000000000000005,
+      "errors": [
+        "validator:invalid_input"
+      ],
+      "retrieval": [],
+      "incident_type": "collision",
+      "agent_failures": {},
+      "timings": {
+        "validator": 0.0
+      },
+      "split": "eval"
+    }
+  ],
+  "extraction_sample_claim": {
+    "field_exact_match": 1.0,
+    "checks": [
+      {
+        "expected_evidence": "ev-form-incident-date",
+        "matched_by": "ev-form-incident-date"
+      },
+      {
+        "expected_evidence": "ev-pdf-estimate-amount",
+        "matched_by": "ev-pdf-estimate-amount"
+      },
+      {
+        "expected_evidence": "ev-image-left-side-damage",
+        "matched_by": "ev-image-damage-left-side"
+      },
+      {
+        "expected_evidence": "ev-image-front-bumper-clear",
+        "matched_by": "ev-image-damage-front-bumper"
+      },
+      {
+        "expected_evidence": "ev-image-rear-view-clear",
+        "matched_by": "ev-image-damage-front-bumper"
+      },
+      {
+        "expected_evidence": "ev-policy-collision-coverage",
+        "matched_by": "ev-contract-coverage-assessment"
+      }
+    ],
+    "fraud_score_ours": 0.05,
+    "fraud_score_expected": 0.12,
+    "consistency_ours": "consistent",
+    "consistency_expected": "consistent",
+    "decision": "covered",
+    "route": "automatic"
+  },
+  "figures": [
+    "results/figures/fraud_scores.png",
+    "results/figures/route_confusion.png"
+  ]
+}

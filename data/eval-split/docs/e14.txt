@@ -1,0 +1,5 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: E14
+Vehicule: modele fictif VC-02
+Zone: pare-chocs avant
+Date du devis: 2026-10-22

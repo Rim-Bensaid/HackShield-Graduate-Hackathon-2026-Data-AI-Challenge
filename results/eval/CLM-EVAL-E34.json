@@ -1,0 +1,101 @@
+{
+  "evidence_store": {
+    "claim_id": "CLM-EVAL-E34",
+    "domain": "auto",
+    "evidences": [],
+    "fraud": {
+      "score": 0.0,
+      "signals": [],
+      "signal_details": []
+    },
+    "consistency": {
+      "status": "inconsistent",
+      "issues": [
+        "invalid estimated amount '-50'"
+      ]
+    },
+    "errors": [
+      {
+        "agent": "validator",
+        "state": "invalid_input",
+        "detail": "invalid estimated amount '-50'"
+      }
+    ]
+  },
+  "decision": {
+    "claim_id": "CLM-EVAL-E34",
+    "status": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_score": 0.0,
+    "fraud_risk": "unknown",
+    "fraud_signals": [],
+    "confidence": 0.0,
+    "eligible_amount_eur": null,
+    "cited_evidence": [],
+    "cited_clauses": [],
+    "explanation": [
+      {
+        "text": "Claim file rejected by the validator: invalid estimated amount '-50'",
+        "evidence_ids": []
+      }
+    ],
+    "errors": [
+      {
+        "agent": "validator",
+        "state": "invalid_input",
+        "detail": "invalid estimated amount '-50'",
+        "source_ref": null
+      }
+    ],
+    "letter": "Subject: your claim CLM-EVAL-E34\n\nDear policyholder,\n\nWe could not process your claim file automatically. A claims handler will contact you to complete or correct the file.\n\nKind regards,\nClaims department\n\n[Synthetic prototype output - not a real insurance decision.]",
+    "rejected_decision": null
+  },
+  "trace": {
+    "claim": {
+      "claim_id": "CLM-EVAL-E34",
+      "policy_id": "POL-SYN-AUTO-001",
+      "policy": {
+        "policy_id": "POL-SYN-AUTO-001",
+        "product": "auto-premium",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "coverage": [
+          "collision_damage",
+          "theft",
+          "glass"
+        ],
+        "deductible_eur": 300
+      },
+      "policy_source": "policies.json",
+      "declared_at": null,
+      "reported_by": "policyholder",
+      "incident": {
+        "date": "2026-10-01",
+        "type": "collision",
+        "type_inferred": false,
+        "description": "Side impact.",
+        "location": null
+      },
+      "estimated_amount_eur": -50,
+      "notes": []
+    },
+    "attachments": [
+      "images/side_door_left_moderate.svg"
+    ],
+    "notes": []
+  },
+  "timings_ms": {
+    "validator": 0.0
+  },
+  "agent_failures": {},
+  "latency_ms": 0.05,
+  "latency_runs_ms": [
+    0.07,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+  ]
+}

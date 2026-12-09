@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: E19
+Vehicule: modele fictif VC-02
+Zone: pare-chocs arriere
+Montant total TTC: 2000 EUR
+Date du devis: 2026-09-29

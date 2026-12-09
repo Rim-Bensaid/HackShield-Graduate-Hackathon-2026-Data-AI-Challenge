@@ -1,0 +1,10 @@
+# core (required)
+pydantic>=2.5
+jsonschema>=4.20
+pytest>=7.4
+pillow>=10.0
+pypdf>=4.0
+# optional
+matplotlib>=3.8        # figures in scripts/evaluate.py
+# ultralytics>=8.2     # only to run a trained VehiDE model on real photos (see notebooks/)
+# reportlab>=4.0       # only to regenerate the PDF of the eval split

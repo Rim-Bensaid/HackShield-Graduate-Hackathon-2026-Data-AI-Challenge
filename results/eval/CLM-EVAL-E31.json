@@ -1,0 +1,398 @@
+{
+  "evidence_store": {
+    "claim_id": "CLM-EVAL-E31",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-11-11.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-11-11"
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The incident type is 'collision'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "collision",
+          "inferred": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The claimant describes the incident as: \"Car found damaged overnight, unknown third party.\".",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Car found damaged overnight, unknown third party.",
+          "declared_severity": "unspecified",
+          "declared_zones": [],
+          "vague_terms": [
+            "overnight",
+            "unknown"
+          ]
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 2000 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "declared_amount",
+          "amount_eur": 2000.0
+        }
+      },
+      {
+        "evidence_id": "ev-policy-pol-eval-005",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-EVAL-005",
+        "claim": "Policy POL-EVAL-005 covers collision_damage, valid from 2026-11-01 to 2027-10-31, deductible 400 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy",
+          "policy_id": "POL-EVAL-005",
+          "coverage": [
+            "collision_damage"
+          ],
+          "effective_from": "2026-11-01",
+          "effective_to": "2027-10-31",
+          "deductible_eur": 400.0
+        }
+      },
+      {
+        "evidence_id": "ev-image-front-bumper-moderate",
+        "source_type": "image",
+        "source_ref": "front_bumper_moderate.svg#pare-chocs-avant",
+        "claim": "The image shows moderate damage on pare-chocs avant (front view).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "zone": "pare-chocs avant",
+          "zone_slug": "pare-chocs-avant",
+          "view": "front",
+          "severity": "moderate",
+          "damage_ratio": 0.1034,
+          "damage_regions": 1,
+          "backend": "svg-geometry",
+          "conflict": false
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "e31.txt#Montant total TTC",
+        "claim": "The repair estimate states a total of 2000 EUR incl. tax.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "estimate_amount",
+          "amount_eur": 2000.0,
+          "document": "e31.txt",
+          "reference": "E31",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "e31.txt#Date du devis",
+        "claim": "The repair estimate is dated 2026-11-12.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "estimate_date",
+          "estimate_date": "2026-11-12",
+          "document": "e31.txt",
+          "reference": "E31",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "e31.txt#Zone",
+        "claim": "The repair estimate covers: pare-chocs avant.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "estimate_zone",
+          "zone": "pare-chocs avant",
+          "zone_slug": "pare-chocs-avant",
+          "document": "e31.txt",
+          "reference": "E31",
+          "synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-01",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-01",
+        "claim": "Clause C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "confidence": 0.65,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-01",
+          "title": "Collision damage",
+          "retrieval_query": "collision damage",
+          "retrieval_topic": "incident_type",
+          "bm25_score": 2.127
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-03",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-03",
+        "claim": "Clause C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-03",
+          "title": "Evidence requirement",
+          "retrieval_query": "claimant must provide evidence of the damage; missing evidence requires human review",
+          "retrieval_topic": "evidence",
+          "bm25_score": 13.583
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-04",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-04",
+        "claim": "Clause C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-04",
+          "title": "Fraud review",
+          "retrieval_query": "contradictions between declared date, damage description and repair estimate require fraud review",
+          "retrieval_topic": "fraud",
+          "bm25_score": 9.843
+        }
+      },
+      {
+        "evidence_id": "ev-clause-c-05",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-05",
+        "claim": "Clause C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "confidence": 0.99,
+        "attributes": {
+          "kind": "clause",
+          "clause_id": "C-05",
+          "title": "Deductible",
+          "retrieval_query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+          "retrieval_topic": "deductible",
+          "bm25_score": 12.64
+        }
+      },
+      {
+        "evidence_id": "ev-contract-coverage-assessment",
+        "source_type": "contract",
+        "source_ref": "auto-policy-synthetic.md#C-01",
+        "claim": "Coverage assessment: covered_in_principle - 'collision_damage' coverage active on 2026-11-11.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "coverage_assessment",
+          "status": "covered_in_principle",
+          "reason": "'collision_damage' coverage active on 2026-11-11",
+          "clause_ids": [
+            "C-01"
+          ],
+          "supporting_evidence": [
+            "ev-clause-c-01",
+            "ev-policy-pol-eval-005",
+            "ev-form-incident-type",
+            "ev-form-incident-date"
+          ],
+          "topic_clauses": {
+            "evidence": "ev-clause-c-03",
+            "fraud": "ev-clause-c-04",
+            "deductible": "ev-clause-c-05"
+          }
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.235,
+      "signals": [
+        "Circumstances are vague or unwitnessed (overnight, unknown). [ev-form-description] (w=0.1)",
+        "Incident occurs 10 days after the policy start (2026-11-01). [ev-policy-pol-eval-005, ev-form-incident-date] (w=0.15)"
+      ],
+      "signal_details": [
+        {
+          "code": "vague_circumstances",
+          "weight": 0.1,
+          "description": "Circumstances are vague or unwitnessed (overnight, unknown).",
+          "evidence_ids": [
+            "ev-form-description"
+          ]
+        },
+        {
+          "code": "new_policy",
+          "weight": 0.15,
+          "description": "Incident occurs 10 days after the policy start (2026-11-01).",
+          "evidence_ids": [
+            "ev-policy-pol-eval-005",
+            "ev-form-incident-date"
+          ]
+        }
+      ]
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": []
+    },
+    "errors": []
+  },
+  "decision": {
+    "claim_id": "CLM-EVAL-E31",
+    "status": "decided",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_score": 0.235,
+    "fraud_risk": "low",
+    "fraud_signals": [
+      "Circumstances are vague or unwitnessed (overnight, unknown).",
+      "Incident occurs 10 days after the policy start (2026-11-01)."
+    ],
+    "confidence": 0.79,
+    "eligible_amount_eur": 1600.0,
+    "cited_evidence": [
+      "ev-clause-c-01",
+      "ev-contract-coverage-assessment",
+      "ev-policy-pol-eval-005",
+      "ev-form-incident-type",
+      "ev-form-incident-date",
+      "ev-image-front-bumper-moderate",
+      "ev-clause-c-05",
+      "ev-form-declared-amount",
+      "ev-pdf-estimate-amount"
+    ],
+    "cited_clauses": [
+      "C-01",
+      "C-05"
+    ],
+    "explanation": [
+      {
+        "text": "Covered under clause C-01: 'collision_damage' coverage active on 2026-11-11; the damage seen in the evidence is consistent with the declared event.",
+        "evidence_ids": [
+          "ev-clause-c-01",
+          "ev-contract-coverage-assessment",
+          "ev-policy-pol-eval-005",
+          "ev-form-incident-type",
+          "ev-form-incident-date",
+          "ev-image-front-bumper-moderate"
+        ]
+      },
+      {
+        "text": "Clause C-05: deductible of 400 EUR subtracted from the eligible amount 2000 EUR -> 1600 EUR.",
+        "evidence_ids": [
+          "ev-clause-c-05",
+          "ev-policy-pol-eval-005",
+          "ev-form-declared-amount",
+          "ev-pdf-estimate-amount"
+        ]
+      }
+    ],
+    "errors": [],
+    "letter": "Subject: your claim CLM-EVAL-E31\n\nDear policyholder,\n\nYour claim is accepted under clause(s) C-01, C-05. After the deductible, the eligible amount is 1600 EUR.\n\nKind regards,\nClaims department\n\n[Synthetic prototype output - not a real insurance decision.]",
+    "rejected_decision": null
+  },
+  "trace": {
+    "claim": {
+      "claim_id": "CLM-EVAL-E31",
+      "policy_id": "POL-EVAL-005",
+      "policy": {
+        "policy_id": "POL-EVAL-005",
+        "product": "auto-standard",
+        "effective_from": "2026-11-01",
+        "effective_to": "2027-10-31",
+        "coverage": [
+          "collision_damage"
+        ],
+        "deductible_eur": 400
+      },
+      "policy_source": "policies.json",
+      "declared_at": null,
+      "reported_by": "policyholder",
+      "incident": {
+        "date": "2026-11-11",
+        "type": "collision",
+        "type_inferred": false,
+        "description": "Car found damaged overnight, unknown third party.",
+        "location": null
+      },
+      "estimated_amount_eur": 2000,
+      "notes": []
+    },
+    "attachments": [
+      "images/front_bumper_moderate.svg",
+      "docs/e31.txt"
+    ],
+    "notes": [],
+    "classified": {
+      "image": [
+        "images/front_bumper_moderate.svg"
+      ],
+      "document": [
+        "docs/e31.txt"
+      ],
+      "audio": []
+    },
+    "retrieval": [
+      {
+        "topic": "incident_type",
+        "query": "collision damage",
+        "clause_id": "C-01",
+        "score": 2.127
+      },
+      {
+        "topic": "evidence",
+        "query": "claimant must provide evidence of the damage; missing evidence requires human review",
+        "clause_id": "C-03",
+        "score": 13.583
+      },
+      {
+        "topic": "fraud",
+        "query": "contradictions between declared date, damage description and repair estimate require fraud review",
+        "clause_id": "C-04",
+        "score": 9.843
+      },
+      {
+        "topic": "deductible",
+        "query": "deductible subtracted from the eligible repair amount when a covered claim is accepted",
+        "clause_id": "C-05",
+        "score": 12.64
+      }
+    ]
+  },
+  "timings_ms": {
+    "validator": 0.0,
+    "classifier": 0.02,
+    "form_agent": 0.1,
+    "image_agent": 0.2,
+    "document_agent": 0.35,
+    "contract_reasoner": 0.17,
+    "fraud_aggregator": 0.04,
+    "auditor": 0.01,
+    "arbiter": 0.04,
+    "citation_validator": 0.01
+  },
+  "agent_failures": {},
+  "latency_ms": 1.64,
+  "latency_runs_ms": [
+    1.62,
+    1.46,
+    1.57,
+    1.61,
+    1.64
+  ]
+}

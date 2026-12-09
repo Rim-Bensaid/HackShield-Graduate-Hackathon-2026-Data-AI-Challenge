@@ -1,75 +1,105 @@
-# VeriClaim Hackathon
+# VeriClaim - team Star Stream
 
-VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. Le systeme recoit un dossier de sinistre automobile et produit une decision traceable, un score de risque de fraude et un projet de lettre.
+HackShield Graduate Hackathon 2026 - Data & AI Challenge. Branch: `BRANCH_Star-Stream`.
 
-Ce depot est le kit de depart des equipes. Il contient le sujet, le perimetre recommande, les contrats d'echange, un dossier de demonstration et la grille d'evaluation.
+| Team | Members | Emails |
+|---|---|---|
+| Star Stream | Nisrine Boujnoun | nisrineboujnoun@gmail.com |
+| | Rim Bensaid | rim.bensaid@usmba.ac.ma |
 
-## Demarrage rapide
+A prototype that turns an automobile claim file into an **explainable, traceable decision**:
+covered / not covered / human review / fraud review, with a fraud-risk score, cited evidence and a draft letter.
+It runs **fully locally** (no API key, no cloud, 0 EUR per claim). Synthetic data only.
 
-1. Lire [BRIEF.md](BRIEF.md), puis choisir un niveau d'ambition.
-2. Prendre connaissance du contrat [contracts/evidence-store.schema.json](contracts/evidence-store.schema.json).
-3. Executer la chaine sur [data/sample-claim](data/sample-claim/).
-4. Mesurer le resultat avec [EVALUATION.md](EVALUATION.md).
-5. Pour noter les equipes, suivre [EVALUATOR_GUIDE.md](EVALUATOR_GUIDE.md).
-6. Completer [SUBMISSION.md](SUBMISSION.md) avant la soutenance.
-7. Pour le workflow des branches et les acces directs, suivre [COLLABORATION.md](COLLABORATION.md).
-8. Pour les resultats et metriques a fournir, suivre [RESULTS_EXPECTATIONS.md](RESULTS_EXPECTATIONS.md).
+The original starter README is in [docs/STARTER_README.md](docs/STARTER_README.md).
+Design details are in [docs/SOLUTION.md](docs/SOLUTION.md).
 
-## Travail demande aux equipes
+## 1. Install
 
-Construire un prototype qui transforme un dossier de sinistre automobile en decision exploitable et verifiable.
+Python 3.10 or newer.
 
-Le prototype doit au minimum :
-
-- recevoir et valider un dossier de sinistre ;
-- analyser au moins deux modalites, par exemple formulaire + image ou formulaire + document ;
-- produire des conclusions structurees dans l'EvidenceStore ;
-- rechercher les clauses pertinentes du contrat et citer les preuves utilisees ;
-- calculer un score de risque de fraude avec des signaux explicables ;
-- prendre une decision ou orienter le dossier vers une revue humaine ;
-- gerer au moins un fichier manquant, une information contradictoire ou une sortie invalide ;
-- fournir une demonstration, des tests et des mesures ;
-- documenter les choix techniques, les limites, la latence et le cout estime.
-
-Les equipes peuvent choisir le niveau de base, intermediaire ou avance decrit dans [BRIEF.md](BRIEF.md). Elles doivent privilegier une chaine complete et mesuree plutot qu'une couverture superficielle de toutes les modalites.
-
-## Dataset principal recommande
-
-Le projet recommande **VehiDE** pour l'analyse des dommages automobiles. Il contient environ 13 945 photos haute resolution et plus de 32 000 instances annotees. La page du dataset indique une licence Apache 2.0. Les instructions de telechargement reproductibles sont dans [data/vehide/README.md](data/vehide/README.md).
-
-Les images ne sont pas incluses dans GitHub en raison de leur taille ; chaque equipe les telecharge localement.
-
-Le pack de cas synthetiques inclut aussi des declarations, polices, clauses de contrat et resultats attendus pour tester le flux complet : [data/synthetic-dataset/README.md](data/synthetic-dataset/README.md).
-
-
-
-## Principes non negociables
-
-- Les donnees de demonstration sont synthetiques : ne jamais deposer de donnees personnelles reelles.
-- L'arbitre ne lit que l'EvidenceStore, jamais les pieces brutes.
-- Toute affirmation de decision doit citer un `evidence_id` existant.
-- Une sortie invalide doit etre rejetee explicitement et rester observable.
-- Les secrets restent dans un fichier `.env` local et ne sont jamais commites.
-
-## Structure
-
-```text
-BRIEF.md                 Sujet et objectifs
-ARCHITECTURE.md          Architecture cible et flux de demo
-DATASETS.md              Donnees autorisees et regles de confidentialite
-EVALUATION.md            Mesures et grille de notation
-SUBMISSION.md            Checklist de rendu des equipes
-EVALUATOR_GUIDE.md       Procedure de notation commune
-contracts/               Contrats JSON de l'interface entre agents
-data/sample-claim/       Dossier synthetique de demonstration
-data/synthetic-dataset/  Cas, polices et contrat synthetiques
-data/vehide/             Instructions pour le dataset image principal
+```bash
+git clone https://github.com/<fork-owner>/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge.git
+cd HackShield-Graduate-Hackathon-2026-Data-AI-Challenge
+git checkout BRANCH_Star-Stream
+python -m venv .venv
+# Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-## Services optionnels
+## 2. Run
 
-Une implementation locale est acceptable. Les services suivants sont facultatifs : un fournisseur LLM, Supabase pour la persistance et Langfuse pour la tracabilite. Les equipes doivent documenter leurs choix et les limites de leur prototype.
+```bash
+# the 4 official synthetic cases -> results/dev/*.json + results/dev/demo.html
+python -m vericlaim run data/synthetic-dataset/claims.json --out results/dev
 
-## Licence des donnees
+# the organisers' demo folder (embedded-policy format)
+python -m vericlaim run data/sample-claim/claim.json --out results/sample
 
-Chaque equipe doit verifier la licence des jeux de donnees externes utilises et l'indiquer dans sa presentation. Le dossier `data/sample-claim` est synthetique et fourni uniquement pour la demonstration.
+# the separate evaluation split (34 cases, incl. perturbations)
+python -m vericlaim run data/eval-split/claims.json --policies data/eval-split/policies.json --out results/eval
+
+# tests (19 automated tests: 4 official cases, perturbations, blind arbiter, citation validator)
+python -m pytest -q
+
+# full evaluation: metrics + figures -> results/metrics.md, results/metrics.json, results/figures/
+python scripts/evaluate.py
+```
+
+Open `results/dev/demo.html` in a browser for the demo. For each case it shows the incoming file, the
+EvidenceStore, the clause retrieval, the fraud signals, the coherence audit, the decision with its cited evidence,
+the errors and the draft letter.
+
+## 3. Results on the official cases
+
+| Case | Expected | Our output | Fraud score | Clauses cited |
+|---|---|---|---|---|
+| CLM-SYN-001 | covered, automatic, low risk, deductible | covered, automatic, low, **1550 EUR** (1850 - 300) | 0.05 | C-01, C-05 |
+| CLM-SYN-002 | human review (missing document) | human review, risk unknown | 0.20 | C-03 |
+| CLM-SYN-003 | fraud review, contradictions, no accusation | fraud review, high risk, 3 contradictions | 0.73 | C-01, C-04 |
+| CLM-SYN-004 | not covered, exclusion clause | not covered, automatic, low | 0.10 | C-02 |
+
+On all 38 cases (4 official + 34 in the separate split): route accuracy 0.92, fraud precision 1.00 / recall 0.83,
+0 decisions with an invalid citation, mean latency about 2 ms per claim. Full tables: [results/metrics.md](results/metrics.md).
+
+## 4. Pipeline
+
+```
+claim folder -> Validator -> Classifier -> deterministic Orchestrator (plain Python)
+                                         |- Form agent      (claim form + policy record)
+                                         |- Image agent     (SVG geometry; YOLO/VehiDE for photos)
+                                         '- Document agent  (repair estimate .txt / .pdf)
+             -> completeness check -> EvidenceStore (ev-... ids, schema-valid)
+             -> Contract reasoner (BM25 retrieval over clauses)  || Fraud aggregator (8 rule signals, noisy-OR)
+             -> Coherence auditor -> Blind arbiter (store only) -> Citation validator -> Draft letter
+```
+
+Error states: `invalid_input`, `low_quality`, `extraction_failed`, `citation_invalid`, `needs_human_review`.
+
+## 5. Repository layout (what we added)
+
+```text
+vericlaim/                  the package (models, agents, retrieval, fraud, auditor, arbiter, citations, CLI, demo page)
+tests/                      pytest suite
+scripts/generate_eval_split.py   builds data/eval-split (34 labelled synthetic cases + images + estimates)
+scripts/evaluate.py         metrics required by RESULTS_EXPECTATIONS.md
+data/eval-split/            separate evaluation split (synthetic, fictional)
+notebooks/vehide_yolo_training.ipynb   trains the damage detector on VehiDE (Colab/Kaggle GPU)
+models/                     put vehide_yolo.pt here (git-ignored)
+results/                    outputs, metrics, figures (first run kept in metrics_first_run.*)
+docs/SOLUTION.md            design, schema extensions, choices, limitations
+```
+
+## 6. VehiDE (real photos)
+
+The VehiDE images are not in the repository (licence and size). To enable the photo backend:
+run `notebooks/vehide_yolo_training.ipynb` on Colab or Kaggle with a GPU, download `vehide_yolo.pt`, put it in
+`models/`, and `pip install ultralytics`. Without the model, a `.jpg/.png` attachment is reported as
+`extraction_failed` and the claim goes to a human; the pipeline never guesses.
+
+Source: Kaggle `hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection`, Apache 2.0 licence according to its page.
+
+## 7. Secrets and data
+
+No API key is needed. `.env`, `kaggle.json`, model weights and VehiDE files are git-ignored.
+All claims, policies, images and estimates are synthetic and fictional.

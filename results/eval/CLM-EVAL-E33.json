@@ -1,0 +1,90 @@
+{
+  "evidence_store": {
+    "claim_id": "CLM-EVAL-E33",
+    "domain": "auto",
+    "evidences": [],
+    "fraud": {
+      "score": 0.0,
+      "signals": [],
+      "signal_details": []
+    },
+    "consistency": {
+      "status": "inconsistent",
+      "issues": [
+        "unknown policy 'POL-NOPE-999'"
+      ]
+    },
+    "errors": [
+      {
+        "agent": "validator",
+        "state": "invalid_input",
+        "detail": "unknown policy 'POL-NOPE-999'"
+      }
+    ]
+  },
+  "decision": {
+    "claim_id": "CLM-EVAL-E33",
+    "status": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_score": 0.0,
+    "fraud_risk": "unknown",
+    "fraud_signals": [],
+    "confidence": 0.0,
+    "eligible_amount_eur": null,
+    "cited_evidence": [],
+    "cited_clauses": [],
+    "explanation": [
+      {
+        "text": "Claim file rejected by the validator: unknown policy 'POL-NOPE-999'",
+        "evidence_ids": []
+      }
+    ],
+    "errors": [
+      {
+        "agent": "validator",
+        "state": "invalid_input",
+        "detail": "unknown policy 'POL-NOPE-999'",
+        "source_ref": null
+      }
+    ],
+    "letter": "Subject: your claim CLM-EVAL-E33\n\nDear policyholder,\n\nWe could not process your claim file automatically. A claims handler will contact you to complete or correct the file.\n\nKind regards,\nClaims department\n\n[Synthetic prototype output - not a real insurance decision.]",
+    "rejected_decision": null
+  },
+  "trace": {
+    "claim": {
+      "claim_id": "CLM-EVAL-E33",
+      "policy_id": "POL-NOPE-999",
+      "policy": null,
+      "policy_source": null,
+      "declared_at": null,
+      "reported_by": "policyholder",
+      "incident": {
+        "date": "2026-10-01",
+        "type": "collision",
+        "type_inferred": false,
+        "description": "Side impact.",
+        "location": null
+      },
+      "estimated_amount_eur": 1500,
+      "notes": []
+    },
+    "attachments": [
+      "images/side_door_left_moderate.svg"
+    ],
+    "notes": []
+  },
+  "timings_ms": {
+    "validator": 0.0
+  },
+  "agent_failures": {},
+  "latency_ms": 0.05,
+  "latency_runs_ms": [
+    0.07,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+  ]
+}

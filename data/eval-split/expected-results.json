@@ -1,0 +1,372 @@
+[
+  {
+    "claim_id": "CLM-EVAL-E01",
+    "scenario": "clean covered side damage",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1800
+  },
+  {
+    "claim_id": "CLM-EVAL-E02",
+    "scenario": "clean covered front, small amount gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2000
+  },
+  {
+    "claim_id": "CLM-EVAL-E03",
+    "scenario": "clean covered rear, zero deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1900
+  },
+  {
+    "claim_id": "CLM-EVAL-E04",
+    "scenario": "minor damage declared as minor",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 150
+  },
+  {
+    "claim_id": "CLM-EVAL-E05",
+    "scenario": "severe damage declared as major (consistent)",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 7300
+  },
+  {
+    "claim_id": "CLM-EVAL-E06",
+    "scenario": "two images (one damaged, one clear)",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1550
+  },
+  {
+    "claim_id": "CLM-EVAL-E07",
+    "scenario": "real PDF estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1550
+  },
+  {
+    "claim_id": "CLM-EVAL-E08",
+    "scenario": "complete file + unsupported audio attachment",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 900
+  },
+  {
+    "claim_id": "CLM-EVAL-E09",
+    "scenario": "no repair estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E10",
+    "scenario": "no damage photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E11",
+    "scenario": "attachment file missing on disk",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E12",
+    "scenario": "empty (unreadable) estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E13",
+    "scenario": "corrupted image file",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E14",
+    "scenario": "estimate without total amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E15",
+    "scenario": "estimate dated before the incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E16",
+    "scenario": "inflated amount x6 + major vs moderate",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E17",
+    "scenario": "new policy + amount x3 + unknown circumstances",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E18",
+    "scenario": "estimate predates incident + no visible damage",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E19",
+    "scenario": "inflated amount x4",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-01",
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E20",
+    "scenario": "mechanical failure (exclusion)",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E21",
+    "scenario": "mechanical failure without documents",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E22",
+    "scenario": "collision on third-party-only policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E23",
+    "scenario": "expired policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E24",
+    "scenario": "incident before policy start",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E25",
+    "scenario": "glass claim: policy covers glass but the contract has no glass clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E26",
+    "scenario": "image text says no damage but a damage region is drawn",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E27",
+    "scenario": "description 'major' vs moderate photo only",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E28",
+    "scenario": "late declaration (45 days) otherwise clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1600
+  },
+  {
+    "claim_id": "CLM-EVAL-E29",
+    "scenario": "amount gap x1.5 only",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E30",
+    "scenario": "estimate zone differs from damaged zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E31",
+    "scenario": "new policy (10 days) + unwitnessed night incident, no contradiction",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "medium",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E32",
+    "scenario": "invalid incident date",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E33",
+    "scenario": "unknown policy",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "CLM-EVAL-E34",
+    "scenario": "negative amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  }
+]

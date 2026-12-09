@@ -1,0 +1,506 @@
+[
+  {
+    "claim_id": "CLM-EVAL-E01",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-03",
+      "type": "collision",
+      "description": "Scraped a pillar in a car park, right front door dented."
+    },
+    "estimated_amount_eur": 2100,
+    "attachments": [
+      "images/side_door_right_moderate.svg",
+      "docs/e01.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E02",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "date": "2026-09-12",
+      "type": "collision",
+      "description": "Front collision at low speed at a roundabout."
+    },
+    "estimated_amount_eur": 2600,
+    "attachments": [
+      "images/front_bumper_moderate.svg",
+      "docs/e02.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E03",
+    "policy_id": "POL-EVAL-008",
+    "incident": {
+      "date": "2026-08-21",
+      "type": "collision",
+      "description": "Hit from behind at a red light."
+    },
+    "estimated_amount_eur": 1900,
+    "attachments": [
+      "images/rear_bumper_moderate.svg",
+      "docs/e03.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E04",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-07-02",
+      "type": "collision",
+      "description": "Small scratch on the rear left door caused by a shopping trolley."
+    },
+    "estimated_amount_eur": 450,
+    "attachments": [
+      "images/side_rear_door_minor.svg",
+      "docs/e04.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E05",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "date": "2026-06-14",
+      "type": "collision",
+      "description": "Major side collision with another vehicle at an intersection."
+    },
+    "estimated_amount_eur": 7800,
+    "attachments": [
+      "images/side_severe.svg",
+      "docs/e05.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E06",
+    "policy_id": "POL-SYN-AUTO-003",
+    "incident": {
+      "date": "2026-10-10",
+      "type": "collision",
+      "description": "Front impact against a bollard."
+    },
+    "estimated_amount_eur": 2400,
+    "attachments": [
+      "images/front_bumper_moderate.svg",
+      "images/rear_clear.svg",
+      "docs/e06.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E07",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-05-05",
+      "type": "collision",
+      "description": "Lateral impact while leaving a parking space."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "images/side_door_left_moderate.svg",
+      "docs/e07.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E08",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-04-11",
+      "type": "collision",
+      "description": "Door hit by a neighbour's car door in a car park."
+    },
+    "estimated_amount_eur": 1200,
+    "attachments": [
+      "images/side_door_left_moderate.svg",
+      "docs/e08.txt",
+      "docs/statement.wav"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E09",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-15",
+      "type": "collision",
+      "description": "Side impact in a narrow street."
+    },
+    "estimated_amount_eur": 2000,
+    "attachments": [
+      "images/side_door_left_moderate.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E10",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "date": "2026-10-16",
+      "type": "collision",
+      "description": "Front impact while parking."
+    },
+    "estimated_amount_eur": 1500,
+    "attachments": [
+      "docs/e10.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E11",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-18",
+      "type": "collision",
+      "description": "Rear impact in traffic."
+    },
+    "estimated_amount_eur": 1700,
+    "attachments": [
+      "images/rear_bumper_moderate.svg",
+      "docs/does-not-exist.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E12",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-19",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "images/side_door_left_moderate.svg",
+      "docs/empty-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E13",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-20",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "images/corrupt.svg",
+      "docs/e13.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E14",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-21",
+      "type": "collision",
+      "description": "Front left impact on a roundabout."
+    },
+    "estimated_amount_eur": 1600,
+    "attachments": [
+      "images/front_bumper_moderate.svg",
+      "docs/e14.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E15",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-20",
+      "type": "collision",
+      "description": "Side impact in a car park."
+    },
+    "estimated_amount_eur": 2100,
+    "attachments": [
+      "images/side_door_right_moderate.svg",
+      "docs/e15.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E16",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "date": "2026-09-02",
+      "type": "collision",
+      "description": "Major damage to the whole side of the car."
+    },
+    "estimated_amount_eur": 12000,
+    "attachments": [
+      "images/side_door_right_moderate.svg",
+      "docs/e16.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E17",
+    "policy_id": "POL-EVAL-005",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Car found damaged, unknown third party during the night."
+    },
+    "estimated_amount_eur": 6000,
+    "attachments": [
+      "images/front_bumper_moderate.svg",
+      "docs/e17.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E18",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-25",
+      "type": "collision",
+      "description": "Front collision with a wall."
+    },
+    "estimated_amount_eur": 3000,
+    "attachments": [
+      "images/front_clear.svg",
+      "docs/e18.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E19",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-09-28",
+      "type": "collision",
+      "description": "Rear impact at a junction."
+    },
+    "estimated_amount_eur": 8000,
+    "attachments": [
+      "images/rear_bumper_moderate.svg",
+      "docs/e19.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E20",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-02",
+      "type": "mechanical_failure",
+      "description": "Engine stopped on the motorway, no collision."
+    },
+    "estimated_amount_eur": 2700,
+    "attachments": [
+      "docs/e20.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E21",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "date": "2026-10-05",
+      "type": "mechanical_failure",
+      "description": "Gearbox failure without any collision."
+    },
+    "estimated_amount_eur": 1900,
+    "attachments": [],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E22",
+    "policy_id": "POL-SYN-AUTO-004",
+    "incident": {
+      "date": "2026-10-06",
+      "type": "collision",
+      "description": "Side impact in a car park."
+    },
+    "estimated_amount_eur": 2100,
+    "attachments": [
+      "images/side_door_right_moderate.svg",
+      "docs/e22.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E23",
+    "policy_id": "POL-EVAL-006",
+    "incident": {
+      "date": "2026-03-10",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 1500,
+    "attachments": [
+      "images/front_bumper_moderate.svg",
+      "docs/e23.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E24",
+    "policy_id": "POL-SYN-AUTO-003",
+    "incident": {
+      "date": "2026-05-15",
+      "type": "collision",
+      "description": "Rear impact in traffic."
+    },
+    "estimated_amount_eur": 1700,
+    "attachments": [
+      "images/rear_bumper_moderate.svg",
+      "docs/e24.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E25",
+    "policy_id": "POL-EVAL-007",
+    "incident": {
+      "date": "2026-10-08",
+      "type": "glass",
+      "description": "Windshield cracked by a stone on the motorway."
+    },
+    "estimated_amount_eur": 600,
+    "attachments": [
+      "images/front_windshield_moderate.svg",
+      "docs/e25.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E26",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-09",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "images/side_conflict.svg",
+      "docs/e26.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E27",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-11",
+      "type": "collision",
+      "description": "Major damage after a collision with a van."
+    },
+    "estimated_amount_eur": 2100,
+    "attachments": [
+      "images/side_door_right_moderate.svg",
+      "docs/e27.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E28",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-08-01",
+      "type": "collision",
+      "description": "Rear impact at a stop sign."
+    },
+    "estimated_amount_eur": 1900,
+    "attachments": [
+      "images/rear_bumper_moderate.svg",
+      "docs/e28.txt"
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-09-15T10:00:00Z"
+  },
+  {
+    "claim_id": "CLM-EVAL-E29",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-13",
+      "type": "collision",
+      "description": "Side impact while overtaking."
+    },
+    "estimated_amount_eur": 3000,
+    "attachments": [
+      "images/side_door_right_moderate.svg",
+      "docs/e29.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E30",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-14",
+      "type": "collision",
+      "description": "Rear impact at a junction."
+    },
+    "estimated_amount_eur": 1800,
+    "attachments": [
+      "images/rear_bumper_moderate.svg",
+      "docs/e30.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E31",
+    "policy_id": "POL-EVAL-005",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Car found damaged overnight, unknown third party."
+    },
+    "estimated_amount_eur": 2000,
+    "attachments": [
+      "images/front_bumper_moderate.svg",
+      "docs/e31.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E32",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-13-45",
+      "type": "collision",
+      "description": "Side impact."
+    },
+    "estimated_amount_eur": 1500,
+    "attachments": [
+      "images/side_door_left_moderate.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E33",
+    "policy_id": "POL-NOPE-999",
+    "incident": {
+      "date": "2026-10-01",
+      "type": "collision",
+      "description": "Side impact."
+    },
+    "estimated_amount_eur": 1500,
+    "attachments": [
+      "images/side_door_left_moderate.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-EVAL-E34",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-01",
+      "type": "collision",
+      "description": "Side impact."
+    },
+    "estimated_amount_eur": -50,
+    "attachments": [
+      "images/side_door_left_moderate.svg"
+    ],
+    "reported_by": "policyholder"
+  }
+]

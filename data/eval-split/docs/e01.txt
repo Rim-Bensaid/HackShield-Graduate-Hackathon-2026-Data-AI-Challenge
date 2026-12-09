@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: E01
+Vehicule: modele fictif VC-02
+Zone: portiere avant droite
+Montant total TTC: 2100 EUR
+Date du devis: 2026-10-04
