@@ -12,7 +12,7 @@ covered / not covered / human review / fraud review, with a fraud-risk score, ci
 It runs **fully locally** (no API key, no cloud, 0 EUR per claim). Synthetic data only.
 
 The original starter README is in [docs/STARTER_README.md](docs/STARTER_README.md).
-Design details are in [docs/SOLUTION.md](docs/SOLUTION.md).
+Design details are in [docs/SOLUTION.md](docs/SOLUTION.md) and the report deliverable is in [docs/StarStream_VeriClaim_Report (1).pdf].
 
 ## 1. Install
 
