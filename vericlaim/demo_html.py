@@ -1,4 +1,4 @@
-"""Self-contained HTML demo page (no server, no dependency): open it in a browser."""
+"""Self-contained HTML demo page : open it in a browser."""
 from __future__ import annotations
 
 import base64

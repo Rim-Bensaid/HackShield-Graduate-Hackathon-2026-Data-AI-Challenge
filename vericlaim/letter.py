@@ -1,4 +1,4 @@
-"""Draft letter generated from the decision only (template, no LLM)."""
+"""Draft letter generated from the decision only ."""
 from __future__ import annotations
 
 from .models import Decision

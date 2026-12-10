@@ -1,7 +1,6 @@
 """Blind arbiter.
 
-Input: the EvidenceStore ONLY (no file paths, no raw content). This module
-imports nothing that can read files. Every statement it makes carries the
+Input: the EvidenceStore only. Every statement it makes carries the
 evidence_ids that support it; citations are then checked by citations.py.
 """
 from __future__ import annotations

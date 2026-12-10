@@ -1,10 +1,10 @@
 """Generate the separate evaluation split (data/eval-split/).
 
-The labels below were written from the contract clauses BEFORE the pipeline was
+The labels below were written from the contract clauses before the pipeline was
 run on these cases, and the pipeline was not tuned on them. Each case states the
 scenario it tests. Everything is synthetic and fictional.
 
-Usage: python scripts/generate_eval_split.py   (reportlab is needed only for E07's PDF)
+Usage: python scripts/generate_eval_split.py  
 """
 from __future__ import annotations
 

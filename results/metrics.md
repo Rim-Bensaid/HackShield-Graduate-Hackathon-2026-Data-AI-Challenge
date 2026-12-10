@@ -15,7 +15,7 @@
 | required-clause recall | 1.0 |
 | eligible amount exact match (covered cases) | None |
 | retrieval rank-1 accuracy | 1.0 |
-| latency mean / p95 (ms) | 1.73 / 2.28 |
+| latency mean / p95 (ms) | 7.4 / 9.02 |
 | agent failures (degraded inputs) | {} |
 | API cost per claim | 0.0 EUR |
 
@@ -40,7 +40,7 @@
 | required-clause recall | 0.971 |
 | eligible amount exact match (covered cases) | 1.0 |
 | retrieval rank-1 accuracy | 0.992 |
-| latency mean / p95 (ms) | 1.85 / 1.88 |
+| latency mean / p95 (ms) | 16.0 / 15.01 |
 | agent failures (degraded inputs) | {'document_agent': 2, 'image_agent': 1} |
 | API cost per claim | 0.0 EUR |
 
@@ -65,7 +65,7 @@
 | required-clause recall | 0.974 |
 | eligible amount exact match (covered cases) | 1.0 |
 | retrieval rank-1 accuracy | 0.993 |
-| latency mean / p95 (ms) | 1.84 / 2.21 |
+| latency mean / p95 (ms) | 15.09 / 15.01 |
 | agent failures (degraded inputs) | {'document_agent': 2, 'image_agent': 1} |
 | API cost per claim | 0.0 EUR |
 

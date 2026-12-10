@@ -1,7 +1,7 @@
 """Fraud aggregator: explainable, rule-based signals combined with a noisy-OR.
 
 score = 1 - prod(1 - w_i) over triggered signals, floored at BASE_SCORE and
-capped at MAX_SCORE (a score is never presented as certainty).
+capped at MAX_SCORE.
 """
 from __future__ import annotations
 

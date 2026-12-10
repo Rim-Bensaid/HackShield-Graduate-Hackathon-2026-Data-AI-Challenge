@@ -1,4 +1,4 @@
-"""Deterministic orchestrator (plain code, no LLM decides the control flow).
+"""Deterministic orchestrator .
 
 validate -> classify -> specialists (parallel) -> completeness check ->
 [contract reasoner || fraud aggregator] (parallel) -> auditor -> blind arbiter

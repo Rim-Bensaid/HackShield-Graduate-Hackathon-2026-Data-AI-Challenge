@@ -361,24 +361,24 @@
     ]
   },
   "timings_ms": {
-    "validator": 0.0,
-    "classifier": 0.02,
-    "form_agent": 0.08,
-    "image_agent": 0.24,
-    "document_agent": 0.39,
-    "contract_reasoner": 0.12,
-    "fraud_aggregator": 0.1,
-    "auditor": 0.02,
-    "arbiter": 0.03,
-    "citation_validator": 0.01
+    "validator": 0.01,
+    "classifier": 0.33,
+    "form_agent": 0.4,
+    "image_agent": 1.4,
+    "document_agent": 1.69,
+    "contract_reasoner": 0.72,
+    "fraud_aggregator": 0.2,
+    "auditor": 0.07,
+    "arbiter": 0.13,
+    "citation_validator": 0.02
   },
   "agent_failures": {},
-  "latency_ms": 1.72,
+  "latency_ms": 9.22,
   "latency_runs_ms": [
-    1.72,
-    1.85,
-    1.74,
-    1.65,
-    1.72
+    29.37,
+    10.07,
+    9.53,
+    9.35,
+    9.22
   ]
 }

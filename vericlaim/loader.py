@@ -1,5 +1,4 @@
-"""Load claim files and normalize the two input formats found in the starter kit.
-
+"""
 Format A (data/synthetic-dataset/claims.json): list of claims, policy referenced
 by policy_id in policies.json, attachments are relative path strings.
 Format B (data/sample-claim/claim.json): one claim, policy embedded, amount inside

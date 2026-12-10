@@ -1,4 +1,4 @@
-"""Tiny BM25 retriever over contract clauses (no external dependency, fully local)."""
+"""Tiny BM25 retriever over contract clauses."""
 from __future__ import annotations
 
 import math
